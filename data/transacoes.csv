@@ -1,0 +1,1568 @@
+id_pgto,ds_tran,dt_refe,vl
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Compra de produto,2025-03-02,9122.23
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Compra de produto,2025-03-20,9424.62
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Compra de produto,2025-03-22,8019.75
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Compra de produto,2025-04-13,707.53
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Compra de produto,2025-04-23,5315.71
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Compra de produto,2025-04-27,3340.59
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Compra de produto,2025-05-23,2068.29
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Compra de produto,2025-06-20,774.07
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Compra de produto,2025-06-21,14952.66
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Compra de produto,2025-07-11,7617.28
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Compra de produto,2025-07-12,9324.48
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Compra de produto,2025-08-02,5455.81
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Compra de produto,2025-08-17,349.8
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Depósito em conta,2025-03-06,7463.15
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Depósito em conta,2025-03-20,2579.41
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Depósito em conta,2025-03-24,2840.57
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Depósito em conta,2025-04-13,7081.3
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Depósito em conta,2025-04-14,1202.29
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Depósito em conta,2025-04-19,8858.94
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Depósito em conta,2025-04-27,765.43
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Depósito em conta,2025-05-28,3755.8
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Depósito em conta,2025-06-06,9069.79
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Depósito em conta,2025-07-11,9115.13
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Depósito em conta,2025-07-27,9012.08
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Depósito em conta,2025-08-02,7598.95
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Depósito em conta,2025-08-15,3768.41
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Pagamento de fornecedor,2025-03-03,4197.91
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Pagamento de fornecedor,2025-03-17,4849.12
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Pagamento de fornecedor,2025-03-19,2300.79
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Pagamento de fornecedor,2025-04-11,8832.23
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Pagamento de fornecedor,2025-04-13,6359.81
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Pagamento de fornecedor,2025-05-03,2308.94
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Pagamento de fornecedor,2025-05-16,1788.9
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Pagamento de fornecedor,2025-06-21,13101.46
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Pagamento de fornecedor,2025-07-14,14474.28
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Pagamento de fornecedor,2025-07-16,9231.27
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Pagamento de fornecedor,2025-07-30,4191.21
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Pagamento de fornecedor,2025-08-02,8420.95
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Pagamento de fornecedor,2025-08-07,8965.46
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Pagamento de serviços,2025-03-01,2153.6
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Pagamento de serviços,2025-03-23,9878.73
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Pagamento de serviços,2025-04-16,6185.3
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Pagamento de serviços,2025-04-18,3579.62
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Pagamento de serviços,2025-05-13,4037.54
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Pagamento de serviços,2025-06-14,4376.69
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Pagamento de serviços,2025-06-29,6028.14
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Pagamento de serviços,2025-07-21,940.71
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Pagamento de serviços,2025-08-09,1891.73
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Recebimento de fatura,2025-02-23,4752.46
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Recebimento de fatura,2025-03-03,7770.79
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Recebimento de fatura,2025-03-23,137.53
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Recebimento de fatura,2025-03-27,5435.58
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Recebimento de fatura,2025-03-29,2832.16
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Recebimento de fatura,2025-04-04,1891.69
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Recebimento de fatura,2025-04-24,5920.01
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Recebimento de fatura,2025-04-30,2337.96
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Recebimento de fatura,2025-05-30,7356.26
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Recebimento de fatura,2025-05-31,8898.26
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Recebimento de fatura,2025-06-01,8088.85
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Recebimento de fatura,2025-06-20,3672.49
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Recebimento de fatura,2025-06-26,4711.99
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Recebimento de fatura,2025-07-03,7433.36
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Recebimento de fatura,2025-07-17,7468.96
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Recebimento de fatura,2025-07-29,8370.11
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Recebimento de fatura,2025-08-06,9074.93
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Recebimento de fatura,2025-08-14,1308.29
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Recebimento de fatura,2025-08-17,5586.16
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Transferência bancária,2025-03-04,7158.15
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Transferência bancária,2025-03-05,3239.98
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Transferência bancária,2025-03-09,4722.77
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Transferência bancária,2025-04-06,5331.47
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Transferência bancária,2025-04-23,3483.12
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Transferência bancária,2025-05-05,1239.04
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Transferência bancária,2025-06-01,4703.59
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Transferência bancária,2025-06-08,7217.24
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Transferência bancária,2025-06-10,8377.33
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Transferência bancária,2025-06-12,6439.12
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Transferência bancária,2025-06-15,4201.91
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Transferência bancária,2025-06-30,7682.47
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Transferência bancária,2025-07-09,1880.9
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Transferência bancária,2025-07-11,9183.82
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Transferência bancária,2025-08-03,11272.07
+05d3bf49-2309-42df-9e6c-766ec075ddf8,Transferência bancária,2025-08-10,9275.29
+25252b98-f46a-4777-884c-e0e0000fc432,Compra de produto,2025-03-09,3480.97
+25252b98-f46a-4777-884c-e0e0000fc432,Compra de produto,2025-03-23,2749.57
+25252b98-f46a-4777-884c-e0e0000fc432,Compra de produto,2025-03-30,5746.65
+25252b98-f46a-4777-884c-e0e0000fc432,Compra de produto,2025-04-09,8447.34
+25252b98-f46a-4777-884c-e0e0000fc432,Compra de produto,2025-04-12,840.85
+25252b98-f46a-4777-884c-e0e0000fc432,Compra de produto,2025-05-27,3242.53
+25252b98-f46a-4777-884c-e0e0000fc432,Compra de produto,2025-06-07,1076.4
+25252b98-f46a-4777-884c-e0e0000fc432,Compra de produto,2025-06-18,1613.55
+25252b98-f46a-4777-884c-e0e0000fc432,Compra de produto,2025-06-19,942.0
+25252b98-f46a-4777-884c-e0e0000fc432,Compra de produto,2025-06-27,6852.05
+25252b98-f46a-4777-884c-e0e0000fc432,Compra de produto,2025-08-01,8494.89
+25252b98-f46a-4777-884c-e0e0000fc432,Compra de produto,2025-08-15,8200.43
+25252b98-f46a-4777-884c-e0e0000fc432,Depósito em conta,2025-02-28,4412.39
+25252b98-f46a-4777-884c-e0e0000fc432,Depósito em conta,2025-03-12,8637.58
+25252b98-f46a-4777-884c-e0e0000fc432,Depósito em conta,2025-03-31,7256.54
+25252b98-f46a-4777-884c-e0e0000fc432,Depósito em conta,2025-04-09,3014.38
+25252b98-f46a-4777-884c-e0e0000fc432,Depósito em conta,2025-04-24,3639.96
+25252b98-f46a-4777-884c-e0e0000fc432,Depósito em conta,2025-05-05,9020.17
+25252b98-f46a-4777-884c-e0e0000fc432,Depósito em conta,2025-05-08,6554.89
+25252b98-f46a-4777-884c-e0e0000fc432,Depósito em conta,2025-06-01,3217.32
+25252b98-f46a-4777-884c-e0e0000fc432,Depósito em conta,2025-06-13,7742.44
+25252b98-f46a-4777-884c-e0e0000fc432,Depósito em conta,2025-06-29,1474.95
+25252b98-f46a-4777-884c-e0e0000fc432,Depósito em conta,2025-07-13,5399.92
+25252b98-f46a-4777-884c-e0e0000fc432,Depósito em conta,2025-07-15,237.44
+25252b98-f46a-4777-884c-e0e0000fc432,Depósito em conta,2025-07-26,3021.32
+25252b98-f46a-4777-884c-e0e0000fc432,Pagamento de fornecedor,2025-03-21,4018.56
+25252b98-f46a-4777-884c-e0e0000fc432,Pagamento de fornecedor,2025-03-28,2879.65
+25252b98-f46a-4777-884c-e0e0000fc432,Pagamento de fornecedor,2025-05-09,7190.59
+25252b98-f46a-4777-884c-e0e0000fc432,Pagamento de fornecedor,2025-06-04,5289.41
+25252b98-f46a-4777-884c-e0e0000fc432,Pagamento de fornecedor,2025-06-06,5178.58
+25252b98-f46a-4777-884c-e0e0000fc432,Pagamento de fornecedor,2025-06-11,6590.33
+25252b98-f46a-4777-884c-e0e0000fc432,Pagamento de fornecedor,2025-07-30,9221.3
+25252b98-f46a-4777-884c-e0e0000fc432,Pagamento de fornecedor,2025-08-05,2784.55
+25252b98-f46a-4777-884c-e0e0000fc432,Pagamento de serviços,2025-03-02,9421.93
+25252b98-f46a-4777-884c-e0e0000fc432,Pagamento de serviços,2025-03-12,7592.96
+25252b98-f46a-4777-884c-e0e0000fc432,Pagamento de serviços,2025-04-05,9722.64
+25252b98-f46a-4777-884c-e0e0000fc432,Pagamento de serviços,2025-04-17,6206.25
+25252b98-f46a-4777-884c-e0e0000fc432,Pagamento de serviços,2025-04-20,7981.19
+25252b98-f46a-4777-884c-e0e0000fc432,Pagamento de serviços,2025-05-05,6983.32
+25252b98-f46a-4777-884c-e0e0000fc432,Pagamento de serviços,2025-06-06,7917.24
+25252b98-f46a-4777-884c-e0e0000fc432,Pagamento de serviços,2025-06-15,4332.22
+25252b98-f46a-4777-884c-e0e0000fc432,Pagamento de serviços,2025-07-08,9793.02
+25252b98-f46a-4777-884c-e0e0000fc432,Pagamento de serviços,2025-07-31,7780.98
+25252b98-f46a-4777-884c-e0e0000fc432,Pagamento de serviços,2025-08-13,6261.28
+25252b98-f46a-4777-884c-e0e0000fc432,Recebimento de fatura,2025-03-20,659.05
+25252b98-f46a-4777-884c-e0e0000fc432,Recebimento de fatura,2025-03-26,6697.57
+25252b98-f46a-4777-884c-e0e0000fc432,Recebimento de fatura,2025-03-28,9174.66
+25252b98-f46a-4777-884c-e0e0000fc432,Recebimento de fatura,2025-04-11,7992.85
+25252b98-f46a-4777-884c-e0e0000fc432,Recebimento de fatura,2025-05-27,3204.93
+25252b98-f46a-4777-884c-e0e0000fc432,Recebimento de fatura,2025-06-30,8536.97
+25252b98-f46a-4777-884c-e0e0000fc432,Recebimento de fatura,2025-07-13,3158.92
+25252b98-f46a-4777-884c-e0e0000fc432,Recebimento de fatura,2025-07-16,7060.24
+25252b98-f46a-4777-884c-e0e0000fc432,Recebimento de fatura,2025-07-17,8528.84
+25252b98-f46a-4777-884c-e0e0000fc432,Recebimento de fatura,2025-07-27,16165.24
+25252b98-f46a-4777-884c-e0e0000fc432,Recebimento de fatura,2025-08-09,3946.48
+25252b98-f46a-4777-884c-e0e0000fc432,Transferência bancária,2025-02-21,8266.18
+25252b98-f46a-4777-884c-e0e0000fc432,Transferência bancária,2025-03-01,8902.47
+25252b98-f46a-4777-884c-e0e0000fc432,Transferência bancária,2025-03-14,4719.48
+25252b98-f46a-4777-884c-e0e0000fc432,Transferência bancária,2025-03-15,6376.67
+25252b98-f46a-4777-884c-e0e0000fc432,Transferência bancária,2025-04-03,9401.19
+25252b98-f46a-4777-884c-e0e0000fc432,Transferência bancária,2025-05-01,7257.45
+25252b98-f46a-4777-884c-e0e0000fc432,Transferência bancária,2025-05-12,124.33
+25252b98-f46a-4777-884c-e0e0000fc432,Transferência bancária,2025-05-24,3891.05
+25252b98-f46a-4777-884c-e0e0000fc432,Transferência bancária,2025-06-21,3007.61
+25252b98-f46a-4777-884c-e0e0000fc432,Transferência bancária,2025-07-19,8520.07
+42a09b90-3a2f-40fa-92b9-408ff743c091,Compra de produto,2025-02-24,6137.84
+42a09b90-3a2f-40fa-92b9-408ff743c091,Compra de produto,2025-03-29,5323.17
+42a09b90-3a2f-40fa-92b9-408ff743c091,Compra de produto,2025-04-06,5128.84
+42a09b90-3a2f-40fa-92b9-408ff743c091,Compra de produto,2025-04-13,1997.12
+42a09b90-3a2f-40fa-92b9-408ff743c091,Compra de produto,2025-04-18,5851.54
+42a09b90-3a2f-40fa-92b9-408ff743c091,Compra de produto,2025-04-19,2835.29
+42a09b90-3a2f-40fa-92b9-408ff743c091,Compra de produto,2025-04-26,8753.79
+42a09b90-3a2f-40fa-92b9-408ff743c091,Compra de produto,2025-05-02,9285.9
+42a09b90-3a2f-40fa-92b9-408ff743c091,Compra de produto,2025-06-19,3327.91
+42a09b90-3a2f-40fa-92b9-408ff743c091,Compra de produto,2025-07-02,8522.81
+42a09b90-3a2f-40fa-92b9-408ff743c091,Compra de produto,2025-08-09,8938.83
+42a09b90-3a2f-40fa-92b9-408ff743c091,Depósito em conta,2025-02-23,1768.86
+42a09b90-3a2f-40fa-92b9-408ff743c091,Depósito em conta,2025-03-08,814.74
+42a09b90-3a2f-40fa-92b9-408ff743c091,Depósito em conta,2025-03-18,8480.62
+42a09b90-3a2f-40fa-92b9-408ff743c091,Depósito em conta,2025-04-07,5638.64
+42a09b90-3a2f-40fa-92b9-408ff743c091,Depósito em conta,2025-05-07,5442.06
+42a09b90-3a2f-40fa-92b9-408ff743c091,Depósito em conta,2025-05-30,7471.47
+42a09b90-3a2f-40fa-92b9-408ff743c091,Depósito em conta,2025-06-12,112.7
+42a09b90-3a2f-40fa-92b9-408ff743c091,Depósito em conta,2025-06-23,2079.42
+42a09b90-3a2f-40fa-92b9-408ff743c091,Depósito em conta,2025-07-17,7774.03
+42a09b90-3a2f-40fa-92b9-408ff743c091,Depósito em conta,2025-07-29,2041.29
+42a09b90-3a2f-40fa-92b9-408ff743c091,Depósito em conta,2025-08-07,6446.04
+42a09b90-3a2f-40fa-92b9-408ff743c091,Pagamento de fornecedor,2025-03-03,2898.19
+42a09b90-3a2f-40fa-92b9-408ff743c091,Pagamento de fornecedor,2025-03-12,8270.22
+42a09b90-3a2f-40fa-92b9-408ff743c091,Pagamento de fornecedor,2025-03-23,7473.19
+42a09b90-3a2f-40fa-92b9-408ff743c091,Pagamento de fornecedor,2025-03-24,9856.79
+42a09b90-3a2f-40fa-92b9-408ff743c091,Pagamento de fornecedor,2025-03-30,1172.54
+42a09b90-3a2f-40fa-92b9-408ff743c091,Pagamento de fornecedor,2025-05-27,4805.77
+42a09b90-3a2f-40fa-92b9-408ff743c091,Pagamento de fornecedor,2025-06-18,2277.56
+42a09b90-3a2f-40fa-92b9-408ff743c091,Pagamento de fornecedor,2025-06-26,6902.52
+42a09b90-3a2f-40fa-92b9-408ff743c091,Pagamento de fornecedor,2025-07-15,1637.87
+42a09b90-3a2f-40fa-92b9-408ff743c091,Pagamento de fornecedor,2025-07-24,4083.62
+42a09b90-3a2f-40fa-92b9-408ff743c091,Pagamento de fornecedor,2025-08-12,1572.84
+42a09b90-3a2f-40fa-92b9-408ff743c091,Pagamento de serviços,2025-03-14,8344.65
+42a09b90-3a2f-40fa-92b9-408ff743c091,Pagamento de serviços,2025-04-22,1074.6
+42a09b90-3a2f-40fa-92b9-408ff743c091,Pagamento de serviços,2025-04-26,398.26
+42a09b90-3a2f-40fa-92b9-408ff743c091,Pagamento de serviços,2025-06-03,6700.97
+42a09b90-3a2f-40fa-92b9-408ff743c091,Pagamento de serviços,2025-06-08,8786.12
+42a09b90-3a2f-40fa-92b9-408ff743c091,Pagamento de serviços,2025-06-14,4340.2
+42a09b90-3a2f-40fa-92b9-408ff743c091,Pagamento de serviços,2025-06-16,9779.12
+42a09b90-3a2f-40fa-92b9-408ff743c091,Pagamento de serviços,2025-06-17,1463.26
+42a09b90-3a2f-40fa-92b9-408ff743c091,Pagamento de serviços,2025-06-19,8097.69
+42a09b90-3a2f-40fa-92b9-408ff743c091,Pagamento de serviços,2025-06-22,12616.15
+42a09b90-3a2f-40fa-92b9-408ff743c091,Pagamento de serviços,2025-06-23,1704.57
+42a09b90-3a2f-40fa-92b9-408ff743c091,Pagamento de serviços,2025-06-24,9380.41
+42a09b90-3a2f-40fa-92b9-408ff743c091,Pagamento de serviços,2025-06-27,7880.57
+42a09b90-3a2f-40fa-92b9-408ff743c091,Pagamento de serviços,2025-07-01,692.7
+42a09b90-3a2f-40fa-92b9-408ff743c091,Pagamento de serviços,2025-07-16,2915.02
+42a09b90-3a2f-40fa-92b9-408ff743c091,Pagamento de serviços,2025-07-24,4954.55
+42a09b90-3a2f-40fa-92b9-408ff743c091,Pagamento de serviços,2025-08-05,4214.57
+42a09b90-3a2f-40fa-92b9-408ff743c091,Recebimento de fatura,2025-02-27,5745.98
+42a09b90-3a2f-40fa-92b9-408ff743c091,Recebimento de fatura,2025-03-11,1239.86
+42a09b90-3a2f-40fa-92b9-408ff743c091,Recebimento de fatura,2025-03-16,6279.83
+42a09b90-3a2f-40fa-92b9-408ff743c091,Recebimento de fatura,2025-04-27,7221.6
+42a09b90-3a2f-40fa-92b9-408ff743c091,Recebimento de fatura,2025-05-03,1070.77
+42a09b90-3a2f-40fa-92b9-408ff743c091,Recebimento de fatura,2025-05-07,6367.27
+42a09b90-3a2f-40fa-92b9-408ff743c091,Recebimento de fatura,2025-05-10,7039.14
+42a09b90-3a2f-40fa-92b9-408ff743c091,Recebimento de fatura,2025-06-25,5348.11
+42a09b90-3a2f-40fa-92b9-408ff743c091,Recebimento de fatura,2025-07-13,7909.9
+42a09b90-3a2f-40fa-92b9-408ff743c091,Recebimento de fatura,2025-07-19,2139.2
+42a09b90-3a2f-40fa-92b9-408ff743c091,Recebimento de fatura,2025-07-28,8661.73
+42a09b90-3a2f-40fa-92b9-408ff743c091,Recebimento de fatura,2025-07-30,4903.41
+42a09b90-3a2f-40fa-92b9-408ff743c091,Recebimento de fatura,2025-08-14,9457.19
+42a09b90-3a2f-40fa-92b9-408ff743c091,Transferência bancária,2025-03-15,4272.67
+42a09b90-3a2f-40fa-92b9-408ff743c091,Transferência bancária,2025-03-19,525.3
+42a09b90-3a2f-40fa-92b9-408ff743c091,Transferência bancária,2025-04-02,3807.87
+42a09b90-3a2f-40fa-92b9-408ff743c091,Transferência bancária,2025-04-03,3146.66
+42a09b90-3a2f-40fa-92b9-408ff743c091,Transferência bancária,2025-05-16,5255.45
+42a09b90-3a2f-40fa-92b9-408ff743c091,Transferência bancária,2025-06-16,8220.67
+42a09b90-3a2f-40fa-92b9-408ff743c091,Transferência bancária,2025-06-21,6853.75
+42a09b90-3a2f-40fa-92b9-408ff743c091,Transferência bancária,2025-07-01,6653.18
+42a09b90-3a2f-40fa-92b9-408ff743c091,Transferência bancária,2025-07-11,2234.43
+42a09b90-3a2f-40fa-92b9-408ff743c091,Transferência bancária,2025-07-23,4651.74
+42a09b90-3a2f-40fa-92b9-408ff743c091,Transferência bancária,2025-07-29,5090.71
+42a09b90-3a2f-40fa-92b9-408ff743c091,Transferência bancária,2025-08-02,6227.71
+42a09b90-3a2f-40fa-92b9-408ff743c091,Transferência bancária,2025-08-07,8706.54
+42a09b90-3a2f-40fa-92b9-408ff743c091,Transferência bancária,2025-08-09,949.21
+42a09b90-3a2f-40fa-92b9-408ff743c091,Transferência bancária,2025-08-10,8937.21
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Compra de produto,2025-03-14,6886.88
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Compra de produto,2025-03-29,6477.81
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Compra de produto,2025-04-15,713.4
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Compra de produto,2025-05-12,1121.59
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Compra de produto,2025-05-23,7300.81
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Compra de produto,2025-06-15,9497.96
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Compra de produto,2025-08-16,8460.47
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Depósito em conta,2025-02-25,5699.12
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Depósito em conta,2025-03-12,3199.92
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Depósito em conta,2025-03-30,3784.56
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Depósito em conta,2025-05-02,10792.29
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Depósito em conta,2025-05-11,1079.54
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Depósito em conta,2025-05-14,1855.54
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Depósito em conta,2025-05-18,9882.1
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Depósito em conta,2025-06-08,6937.8
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Depósito em conta,2025-06-19,6878.31
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Depósito em conta,2025-06-24,2736.79
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Depósito em conta,2025-07-19,6833.44
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Depósito em conta,2025-07-22,7419.48
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Depósito em conta,2025-08-04,6665.33
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Depósito em conta,2025-08-16,6001.13
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Pagamento de fornecedor,2025-03-17,638.24
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Pagamento de fornecedor,2025-03-27,9822.09
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Pagamento de fornecedor,2025-04-10,3468.14
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Pagamento de fornecedor,2025-04-15,8898.61
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Pagamento de fornecedor,2025-04-29,3454.8
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Pagamento de fornecedor,2025-05-03,7605.25
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Pagamento de fornecedor,2025-05-17,5614.73
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Pagamento de fornecedor,2025-05-21,248.78
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Pagamento de fornecedor,2025-06-03,9420.19
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Pagamento de fornecedor,2025-06-06,7028.1
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Pagamento de fornecedor,2025-06-16,4383.69
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Pagamento de fornecedor,2025-07-18,5855.36
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Pagamento de fornecedor,2025-07-21,344.76
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Pagamento de fornecedor,2025-07-22,910.62
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Pagamento de fornecedor,2025-07-27,3498.61
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Pagamento de fornecedor,2025-08-01,490.04
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Pagamento de fornecedor,2025-08-13,1469.68
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Pagamento de fornecedor,2025-08-14,5151.52
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Pagamento de serviços,2025-02-22,7577.08
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Pagamento de serviços,2025-03-13,7429.68
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Pagamento de serviços,2025-03-25,9814.06
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Pagamento de serviços,2025-03-26,7867.01
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Pagamento de serviços,2025-04-06,7769.79
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Pagamento de serviços,2025-04-20,6434.490000000001
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Pagamento de serviços,2025-05-17,847.52
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Pagamento de serviços,2025-05-23,1213.07
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Pagamento de serviços,2025-06-04,9998.81
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Pagamento de serviços,2025-06-13,2165.59
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Pagamento de serviços,2025-06-27,7312.64
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Pagamento de serviços,2025-07-09,5576.61
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Pagamento de serviços,2025-07-29,8978.06
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Recebimento de fatura,2025-03-23,7490.71
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Recebimento de fatura,2025-04-09,4349.14
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Recebimento de fatura,2025-04-12,8886.46
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Recebimento de fatura,2025-04-17,1634.94
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Recebimento de fatura,2025-05-04,5555.52
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Recebimento de fatura,2025-05-05,994.29
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Recebimento de fatura,2025-06-07,1322.46
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Recebimento de fatura,2025-06-16,7486.36
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Recebimento de fatura,2025-06-22,555.9
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Recebimento de fatura,2025-06-26,8213.38
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Recebimento de fatura,2025-07-08,9327.35
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Recebimento de fatura,2025-07-14,855.84
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Recebimento de fatura,2025-07-17,6876.13
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Recebimento de fatura,2025-07-20,3694.26
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Recebimento de fatura,2025-08-04,1584.46
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Transferência bancária,2025-02-28,9637.47
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Transferência bancária,2025-03-07,3673.61
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Transferência bancária,2025-03-18,1296.54
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Transferência bancária,2025-03-20,8338.64
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Transferência bancária,2025-04-05,5366.3
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Transferência bancária,2025-04-23,2578.93
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Transferência bancária,2025-05-05,7838.24
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Transferência bancária,2025-05-20,2660.19
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Transferência bancária,2025-06-07,5576.31
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Transferência bancária,2025-06-10,6420.19
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Transferência bancária,2025-07-05,5336.37
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Transferência bancária,2025-07-10,430.46
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Transferência bancária,2025-07-24,2706.27
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Transferência bancária,2025-08-01,6574.6
+6126ffd9-220c-437a-82a7-9b77ed6a9ab3,Transferência bancária,2025-08-16,8568.26
+6a35ed17-f784-434f-9164-a6837ccd84d8,Compra de produto,2025-02-27,2660.56
+6a35ed17-f784-434f-9164-a6837ccd84d8,Compra de produto,2025-03-23,8239.26
+6a35ed17-f784-434f-9164-a6837ccd84d8,Compra de produto,2025-03-25,8338.52
+6a35ed17-f784-434f-9164-a6837ccd84d8,Compra de produto,2025-04-11,1531.0
+6a35ed17-f784-434f-9164-a6837ccd84d8,Compra de produto,2025-05-26,4497.55
+6a35ed17-f784-434f-9164-a6837ccd84d8,Compra de produto,2025-06-06,8836.47
+6a35ed17-f784-434f-9164-a6837ccd84d8,Compra de produto,2025-07-02,8183.27
+6a35ed17-f784-434f-9164-a6837ccd84d8,Compra de produto,2025-07-18,7056.42
+6a35ed17-f784-434f-9164-a6837ccd84d8,Depósito em conta,2025-03-15,7344.39
+6a35ed17-f784-434f-9164-a6837ccd84d8,Depósito em conta,2025-03-27,2381.21
+6a35ed17-f784-434f-9164-a6837ccd84d8,Depósito em conta,2025-04-02,3366.73
+6a35ed17-f784-434f-9164-a6837ccd84d8,Depósito em conta,2025-04-10,5676.36
+6a35ed17-f784-434f-9164-a6837ccd84d8,Depósito em conta,2025-04-29,5606.51
+6a35ed17-f784-434f-9164-a6837ccd84d8,Depósito em conta,2025-05-02,6404.64
+6a35ed17-f784-434f-9164-a6837ccd84d8,Depósito em conta,2025-05-18,8260.49
+6a35ed17-f784-434f-9164-a6837ccd84d8,Depósito em conta,2025-06-05,611.32
+6a35ed17-f784-434f-9164-a6837ccd84d8,Depósito em conta,2025-06-26,4218.02
+6a35ed17-f784-434f-9164-a6837ccd84d8,Depósito em conta,2025-07-06,2936.38
+6a35ed17-f784-434f-9164-a6837ccd84d8,Depósito em conta,2025-07-14,5989.87
+6a35ed17-f784-434f-9164-a6837ccd84d8,Depósito em conta,2025-07-24,8769.95
+6a35ed17-f784-434f-9164-a6837ccd84d8,Pagamento de fornecedor,2025-03-24,6336.54
+6a35ed17-f784-434f-9164-a6837ccd84d8,Pagamento de fornecedor,2025-03-29,11922.7
+6a35ed17-f784-434f-9164-a6837ccd84d8,Pagamento de fornecedor,2025-04-12,6057.6
+6a35ed17-f784-434f-9164-a6837ccd84d8,Pagamento de fornecedor,2025-04-30,4821.85
+6a35ed17-f784-434f-9164-a6837ccd84d8,Pagamento de fornecedor,2025-05-08,6951.82
+6a35ed17-f784-434f-9164-a6837ccd84d8,Pagamento de fornecedor,2025-05-27,2675.79
+6a35ed17-f784-434f-9164-a6837ccd84d8,Pagamento de fornecedor,2025-06-01,994.01
+6a35ed17-f784-434f-9164-a6837ccd84d8,Pagamento de fornecedor,2025-07-11,8590.86
+6a35ed17-f784-434f-9164-a6837ccd84d8,Pagamento de fornecedor,2025-07-30,1858.63
+6a35ed17-f784-434f-9164-a6837ccd84d8,Pagamento de fornecedor,2025-08-02,3172.65
+6a35ed17-f784-434f-9164-a6837ccd84d8,Pagamento de serviços,2025-02-25,2200.26
+6a35ed17-f784-434f-9164-a6837ccd84d8,Pagamento de serviços,2025-04-11,8007.7
+6a35ed17-f784-434f-9164-a6837ccd84d8,Pagamento de serviços,2025-04-21,1813.56
+6a35ed17-f784-434f-9164-a6837ccd84d8,Pagamento de serviços,2025-05-02,8800.73
+6a35ed17-f784-434f-9164-a6837ccd84d8,Pagamento de serviços,2025-05-03,3095.59
+6a35ed17-f784-434f-9164-a6837ccd84d8,Pagamento de serviços,2025-05-10,4007.82
+6a35ed17-f784-434f-9164-a6837ccd84d8,Pagamento de serviços,2025-05-30,6034.3
+6a35ed17-f784-434f-9164-a6837ccd84d8,Pagamento de serviços,2025-06-23,2969.68
+6a35ed17-f784-434f-9164-a6837ccd84d8,Pagamento de serviços,2025-07-18,5129.43
+6a35ed17-f784-434f-9164-a6837ccd84d8,Recebimento de fatura,2025-02-28,1312.43
+6a35ed17-f784-434f-9164-a6837ccd84d8,Recebimento de fatura,2025-03-07,370.44
+6a35ed17-f784-434f-9164-a6837ccd84d8,Recebimento de fatura,2025-03-18,9880.98
+6a35ed17-f784-434f-9164-a6837ccd84d8,Recebimento de fatura,2025-03-21,7639.02
+6a35ed17-f784-434f-9164-a6837ccd84d8,Recebimento de fatura,2025-03-28,8480.52
+6a35ed17-f784-434f-9164-a6837ccd84d8,Recebimento de fatura,2025-03-30,7750.76
+6a35ed17-f784-434f-9164-a6837ccd84d8,Recebimento de fatura,2025-04-09,9584.2
+6a35ed17-f784-434f-9164-a6837ccd84d8,Recebimento de fatura,2025-04-20,7973.66
+6a35ed17-f784-434f-9164-a6837ccd84d8,Recebimento de fatura,2025-04-21,6201.09
+6a35ed17-f784-434f-9164-a6837ccd84d8,Recebimento de fatura,2025-05-05,5980.52
+6a35ed17-f784-434f-9164-a6837ccd84d8,Recebimento de fatura,2025-05-20,4940.72
+6a35ed17-f784-434f-9164-a6837ccd84d8,Recebimento de fatura,2025-05-25,2725.32
+6a35ed17-f784-434f-9164-a6837ccd84d8,Recebimento de fatura,2025-05-27,7741.15
+6a35ed17-f784-434f-9164-a6837ccd84d8,Recebimento de fatura,2025-05-29,1601.29
+6a35ed17-f784-434f-9164-a6837ccd84d8,Recebimento de fatura,2025-06-09,5365.87
+6a35ed17-f784-434f-9164-a6837ccd84d8,Recebimento de fatura,2025-06-18,6252.02
+6a35ed17-f784-434f-9164-a6837ccd84d8,Recebimento de fatura,2025-07-07,2722.0
+6a35ed17-f784-434f-9164-a6837ccd84d8,Recebimento de fatura,2025-07-16,1665.91
+6a35ed17-f784-434f-9164-a6837ccd84d8,Recebimento de fatura,2025-07-21,1277.35
+6a35ed17-f784-434f-9164-a6837ccd84d8,Transferência bancária,2025-03-05,6898.19
+6a35ed17-f784-434f-9164-a6837ccd84d8,Transferência bancária,2025-03-09,548.63
+6a35ed17-f784-434f-9164-a6837ccd84d8,Transferência bancária,2025-03-21,9457.46
+6a35ed17-f784-434f-9164-a6837ccd84d8,Transferência bancária,2025-04-19,6958.27
+6a35ed17-f784-434f-9164-a6837ccd84d8,Transferência bancária,2025-04-21,4922.37
+6a35ed17-f784-434f-9164-a6837ccd84d8,Transferência bancária,2025-04-24,9371.88
+6a35ed17-f784-434f-9164-a6837ccd84d8,Transferência bancária,2025-04-26,7137.1
+6a35ed17-f784-434f-9164-a6837ccd84d8,Transferência bancária,2025-05-01,7744.04
+6a35ed17-f784-434f-9164-a6837ccd84d8,Transferência bancária,2025-05-05,9122.2
+6a35ed17-f784-434f-9164-a6837ccd84d8,Transferência bancária,2025-05-20,4375.969999999999
+6a35ed17-f784-434f-9164-a6837ccd84d8,Transferência bancária,2025-05-29,1028.57
+6a35ed17-f784-434f-9164-a6837ccd84d8,Transferência bancária,2025-06-03,8530.86
+6a35ed17-f784-434f-9164-a6837ccd84d8,Transferência bancária,2025-06-28,860.63
+6a35ed17-f784-434f-9164-a6837ccd84d8,Transferência bancária,2025-07-02,4603.29
+6a35ed17-f784-434f-9164-a6837ccd84d8,Transferência bancária,2025-07-03,7442.3
+6a35ed17-f784-434f-9164-a6837ccd84d8,Transferência bancária,2025-07-08,5736.69
+6a35ed17-f784-434f-9164-a6837ccd84d8,Transferência bancária,2025-07-29,7820.77
+6d455faf-1980-4d28-ac51-ae4f01962b43,Compra de produto,2025-03-05,5344.16
+6d455faf-1980-4d28-ac51-ae4f01962b43,Compra de produto,2025-04-10,9180.37
+6d455faf-1980-4d28-ac51-ae4f01962b43,Compra de produto,2025-05-10,8451.24
+6d455faf-1980-4d28-ac51-ae4f01962b43,Compra de produto,2025-06-12,4941.94
+6d455faf-1980-4d28-ac51-ae4f01962b43,Compra de produto,2025-07-11,4584.99
+6d455faf-1980-4d28-ac51-ae4f01962b43,Compra de produto,2025-07-19,9926.81
+6d455faf-1980-4d28-ac51-ae4f01962b43,Compra de produto,2025-07-30,3223.97
+6d455faf-1980-4d28-ac51-ae4f01962b43,Compra de produto,2025-08-11,2447.55
+6d455faf-1980-4d28-ac51-ae4f01962b43,Compra de produto,2025-08-15,1218.22
+6d455faf-1980-4d28-ac51-ae4f01962b43,Depósito em conta,2025-04-09,7967.2
+6d455faf-1980-4d28-ac51-ae4f01962b43,Depósito em conta,2025-04-17,7718.3
+6d455faf-1980-4d28-ac51-ae4f01962b43,Depósito em conta,2025-05-15,1971.25
+6d455faf-1980-4d28-ac51-ae4f01962b43,Depósito em conta,2025-05-21,6213.61
+6d455faf-1980-4d28-ac51-ae4f01962b43,Depósito em conta,2025-06-10,7622.94
+6d455faf-1980-4d28-ac51-ae4f01962b43,Depósito em conta,2025-06-28,7300.8
+6d455faf-1980-4d28-ac51-ae4f01962b43,Depósito em conta,2025-06-29,6453.24
+6d455faf-1980-4d28-ac51-ae4f01962b43,Depósito em conta,2025-07-05,3054.15
+6d455faf-1980-4d28-ac51-ae4f01962b43,Depósito em conta,2025-07-13,7398.62
+6d455faf-1980-4d28-ac51-ae4f01962b43,Depósito em conta,2025-07-24,460.37
+6d455faf-1980-4d28-ac51-ae4f01962b43,Depósito em conta,2025-07-30,1098.96
+6d455faf-1980-4d28-ac51-ae4f01962b43,Depósito em conta,2025-08-12,8478.72
+6d455faf-1980-4d28-ac51-ae4f01962b43,Depósito em conta,2025-08-17,2886.33
+6d455faf-1980-4d28-ac51-ae4f01962b43,Pagamento de fornecedor,2025-03-05,3962.44
+6d455faf-1980-4d28-ac51-ae4f01962b43,Pagamento de fornecedor,2025-03-08,8365.31
+6d455faf-1980-4d28-ac51-ae4f01962b43,Pagamento de fornecedor,2025-03-11,10235.01
+6d455faf-1980-4d28-ac51-ae4f01962b43,Pagamento de fornecedor,2025-04-02,1130.17
+6d455faf-1980-4d28-ac51-ae4f01962b43,Pagamento de fornecedor,2025-04-28,5109.04
+6d455faf-1980-4d28-ac51-ae4f01962b43,Pagamento de fornecedor,2025-05-01,8470.74
+6d455faf-1980-4d28-ac51-ae4f01962b43,Pagamento de fornecedor,2025-05-27,6614.69
+6d455faf-1980-4d28-ac51-ae4f01962b43,Pagamento de fornecedor,2025-06-06,7031.97
+6d455faf-1980-4d28-ac51-ae4f01962b43,Pagamento de fornecedor,2025-06-13,3777.63
+6d455faf-1980-4d28-ac51-ae4f01962b43,Pagamento de fornecedor,2025-06-22,5188.22
+6d455faf-1980-4d28-ac51-ae4f01962b43,Pagamento de fornecedor,2025-06-28,7647.98
+6d455faf-1980-4d28-ac51-ae4f01962b43,Pagamento de fornecedor,2025-07-03,6109.29
+6d455faf-1980-4d28-ac51-ae4f01962b43,Pagamento de fornecedor,2025-07-06,8097.79
+6d455faf-1980-4d28-ac51-ae4f01962b43,Pagamento de fornecedor,2025-07-11,8176.18
+6d455faf-1980-4d28-ac51-ae4f01962b43,Pagamento de fornecedor,2025-07-30,469.36
+6d455faf-1980-4d28-ac51-ae4f01962b43,Pagamento de fornecedor,2025-08-13,2545.08
+6d455faf-1980-4d28-ac51-ae4f01962b43,Pagamento de serviços,2025-05-15,6643.04
+6d455faf-1980-4d28-ac51-ae4f01962b43,Pagamento de serviços,2025-07-01,7888.52
+6d455faf-1980-4d28-ac51-ae4f01962b43,Pagamento de serviços,2025-07-06,4066.84
+6d455faf-1980-4d28-ac51-ae4f01962b43,Pagamento de serviços,2025-07-09,5566.15
+6d455faf-1980-4d28-ac51-ae4f01962b43,Pagamento de serviços,2025-07-23,3364.45
+6d455faf-1980-4d28-ac51-ae4f01962b43,Pagamento de serviços,2025-07-31,4132.61
+6d455faf-1980-4d28-ac51-ae4f01962b43,Recebimento de fatura,2025-02-23,5045.76
+6d455faf-1980-4d28-ac51-ae4f01962b43,Recebimento de fatura,2025-03-08,6270.27
+6d455faf-1980-4d28-ac51-ae4f01962b43,Recebimento de fatura,2025-03-10,2231.81
+6d455faf-1980-4d28-ac51-ae4f01962b43,Recebimento de fatura,2025-03-12,737.44
+6d455faf-1980-4d28-ac51-ae4f01962b43,Recebimento de fatura,2025-03-17,5765.25
+6d455faf-1980-4d28-ac51-ae4f01962b43,Recebimento de fatura,2025-03-24,7899.73
+6d455faf-1980-4d28-ac51-ae4f01962b43,Recebimento de fatura,2025-03-29,3937.54
+6d455faf-1980-4d28-ac51-ae4f01962b43,Recebimento de fatura,2025-04-14,4180.21
+6d455faf-1980-4d28-ac51-ae4f01962b43,Recebimento de fatura,2025-04-16,7052.22
+6d455faf-1980-4d28-ac51-ae4f01962b43,Recebimento de fatura,2025-05-02,4391.53
+6d455faf-1980-4d28-ac51-ae4f01962b43,Recebimento de fatura,2025-05-08,2838.18
+6d455faf-1980-4d28-ac51-ae4f01962b43,Recebimento de fatura,2025-05-15,2163.13
+6d455faf-1980-4d28-ac51-ae4f01962b43,Recebimento de fatura,2025-05-18,6540.02
+6d455faf-1980-4d28-ac51-ae4f01962b43,Recebimento de fatura,2025-06-08,1691.14
+6d455faf-1980-4d28-ac51-ae4f01962b43,Recebimento de fatura,2025-06-10,8151.49
+6d455faf-1980-4d28-ac51-ae4f01962b43,Recebimento de fatura,2025-06-13,6495.89
+6d455faf-1980-4d28-ac51-ae4f01962b43,Recebimento de fatura,2025-06-17,1901.33
+6d455faf-1980-4d28-ac51-ae4f01962b43,Recebimento de fatura,2025-06-20,3916.55
+6d455faf-1980-4d28-ac51-ae4f01962b43,Recebimento de fatura,2025-06-21,6119.56
+6d455faf-1980-4d28-ac51-ae4f01962b43,Recebimento de fatura,2025-06-26,9984.41
+6d455faf-1980-4d28-ac51-ae4f01962b43,Recebimento de fatura,2025-07-04,281.59
+6d455faf-1980-4d28-ac51-ae4f01962b43,Recebimento de fatura,2025-07-17,658.07
+6d455faf-1980-4d28-ac51-ae4f01962b43,Recebimento de fatura,2025-07-23,765.86
+6d455faf-1980-4d28-ac51-ae4f01962b43,Recebimento de fatura,2025-07-25,6607.2
+6d455faf-1980-4d28-ac51-ae4f01962b43,Recebimento de fatura,2025-08-11,650.9
+6d455faf-1980-4d28-ac51-ae4f01962b43,Recebimento de fatura,2025-08-19,4472.17
+6d455faf-1980-4d28-ac51-ae4f01962b43,Transferência bancária,2025-03-05,181.72
+6d455faf-1980-4d28-ac51-ae4f01962b43,Transferência bancária,2025-03-09,3622.04
+6d455faf-1980-4d28-ac51-ae4f01962b43,Transferência bancária,2025-04-09,6782.83
+6d455faf-1980-4d28-ac51-ae4f01962b43,Transferência bancária,2025-04-28,2356.77
+6d455faf-1980-4d28-ac51-ae4f01962b43,Transferência bancária,2025-05-19,2034.6
+6d455faf-1980-4d28-ac51-ae4f01962b43,Transferência bancária,2025-05-20,1255.83
+6d455faf-1980-4d28-ac51-ae4f01962b43,Transferência bancária,2025-06-13,3253.6
+6d455faf-1980-4d28-ac51-ae4f01962b43,Transferência bancária,2025-06-18,628.17
+6d455faf-1980-4d28-ac51-ae4f01962b43,Transferência bancária,2025-06-20,8213.37
+6d455faf-1980-4d28-ac51-ae4f01962b43,Transferência bancária,2025-07-31,493.5
+6d455faf-1980-4d28-ac51-ae4f01962b43,Transferência bancária,2025-08-14,13368.68
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Compra de produto,2025-02-26,7124.26
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Compra de produto,2025-03-02,2918.14
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Compra de produto,2025-03-03,5208.65
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Compra de produto,2025-03-12,100.16
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Compra de produto,2025-03-21,3625.94
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Compra de produto,2025-03-25,9229.71
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Compra de produto,2025-03-27,6352.18
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Compra de produto,2025-04-14,6899.56
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Compra de produto,2025-04-21,245.14
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Compra de produto,2025-05-06,9947.17
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Compra de produto,2025-05-09,8601.96
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Compra de produto,2025-05-12,7251.79
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Compra de produto,2025-05-22,4624.82
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Compra de produto,2025-06-15,2056.24
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Compra de produto,2025-06-24,7045.83
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Compra de produto,2025-07-06,2241.3
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Compra de produto,2025-07-07,6405.65
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Compra de produto,2025-07-23,8816.24
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Compra de produto,2025-08-14,3085.93
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Compra de produto,2025-08-15,1550.32
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Depósito em conta,2025-02-28,7882.55
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Depósito em conta,2025-03-11,7841.39
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Depósito em conta,2025-03-19,1366.5
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Depósito em conta,2025-03-21,6258.47
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Depósito em conta,2025-05-10,3502.64
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Depósito em conta,2025-05-21,2420.11
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Depósito em conta,2025-05-26,4268.66
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Depósito em conta,2025-05-27,9876.91
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Depósito em conta,2025-07-12,2811.65
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Depósito em conta,2025-07-23,8342.26
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Depósito em conta,2025-07-25,3866.13
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Depósito em conta,2025-07-27,2734.4
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Depósito em conta,2025-08-07,4817.97
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Depósito em conta,2025-08-10,1739.44
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Depósito em conta,2025-08-15,8849.51
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Pagamento de fornecedor,2025-03-01,304.97
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Pagamento de fornecedor,2025-03-30,4161.9
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Pagamento de fornecedor,2025-05-09,551.72
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Pagamento de fornecedor,2025-05-22,9378.71
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Pagamento de fornecedor,2025-05-27,2523.02
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Pagamento de fornecedor,2025-06-19,10830.11
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Pagamento de fornecedor,2025-06-28,8395.25
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Pagamento de fornecedor,2025-07-05,3263.12
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Pagamento de fornecedor,2025-07-10,7468.18
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Pagamento de fornecedor,2025-07-21,9094.87
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Pagamento de serviços,2025-03-06,1823.6
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Pagamento de serviços,2025-03-20,4042.3
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Pagamento de serviços,2025-03-21,962.08
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Pagamento de serviços,2025-04-05,4643.9
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Pagamento de serviços,2025-04-06,2572.33
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Pagamento de serviços,2025-05-09,5356.07
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Pagamento de serviços,2025-06-02,1555.59
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Pagamento de serviços,2025-06-19,2180.14
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Pagamento de serviços,2025-07-16,4964.62
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Pagamento de serviços,2025-07-17,3155.51
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Pagamento de serviços,2025-07-24,6335.38
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Pagamento de serviços,2025-07-28,8091.94
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Pagamento de serviços,2025-08-06,3081.7
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Pagamento de serviços,2025-08-08,1778.85
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Pagamento de serviços,2025-08-18,13370.07
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Recebimento de fatura,2025-03-03,9183.53
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Recebimento de fatura,2025-03-11,5476.26
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Recebimento de fatura,2025-04-13,7133.31
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Recebimento de fatura,2025-04-29,4857.75
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Recebimento de fatura,2025-05-18,5844.51
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Recebimento de fatura,2025-05-20,5428.36
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Recebimento de fatura,2025-06-03,2904.41
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Recebimento de fatura,2025-07-25,4094.28
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Recebimento de fatura,2025-07-28,4740.33
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Transferência bancária,2025-02-22,3603.76
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Transferência bancária,2025-03-07,3606.37
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Transferência bancária,2025-03-13,7181.98
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Transferência bancária,2025-03-14,3599.47
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Transferência bancária,2025-04-22,7591.35
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Transferência bancária,2025-04-23,8543.85
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Transferência bancária,2025-04-26,4543.6
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Transferência bancária,2025-05-03,4474.55
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Transferência bancária,2025-05-28,7052.31
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Transferência bancária,2025-05-29,5362.69
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Transferência bancária,2025-06-06,7304.34
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Transferência bancária,2025-07-06,2906.52
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Transferência bancária,2025-07-13,4295.21
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Transferência bancária,2025-07-18,4159.94
+7295dcae-d6e5-4fd2-8b27-497d1b76fc15,Transferência bancária,2025-07-26,8452.08
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Compra de produto,2025-02-21,4110.16
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Compra de produto,2025-03-08,6855.77
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Compra de produto,2025-03-30,6759.34
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Compra de produto,2025-03-31,2545.46
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Compra de produto,2025-04-19,2049.91
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Compra de produto,2025-04-30,8550.05
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Compra de produto,2025-05-10,199.12
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Compra de produto,2025-05-13,805.36
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Compra de produto,2025-06-13,5043.63
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Compra de produto,2025-06-28,8316.71
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Compra de produto,2025-07-21,5219.15
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Compra de produto,2025-08-13,2219.27
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Depósito em conta,2025-02-22,1498.73
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Depósito em conta,2025-03-07,7386.14
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Depósito em conta,2025-03-18,1249.8
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Depósito em conta,2025-04-16,3198.49
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Depósito em conta,2025-04-28,4041.07
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Depósito em conta,2025-05-01,3319.3
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Depósito em conta,2025-06-16,3121.43
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Depósito em conta,2025-06-22,9853.43
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Depósito em conta,2025-06-29,1402.18
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Depósito em conta,2025-07-31,3461.44
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Depósito em conta,2025-08-03,4603.32
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Depósito em conta,2025-08-18,4724.19
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Pagamento de fornecedor,2025-02-23,8776.09
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Pagamento de fornecedor,2025-02-27,2505.01
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Pagamento de fornecedor,2025-03-08,953.84
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Pagamento de fornecedor,2025-03-26,5624.51
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Pagamento de fornecedor,2025-04-14,5303.91
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Pagamento de fornecedor,2025-04-21,8753.2
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Pagamento de fornecedor,2025-05-07,4304.68
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Pagamento de fornecedor,2025-05-14,8196.36
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Pagamento de fornecedor,2025-06-19,4741.71
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Pagamento de fornecedor,2025-06-24,2829.38
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Pagamento de fornecedor,2025-07-08,2339.18
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Pagamento de fornecedor,2025-08-09,4233.93
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Pagamento de fornecedor,2025-08-19,1489.36
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Pagamento de serviços,2025-03-02,6886.64
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Pagamento de serviços,2025-03-05,8719.91
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Pagamento de serviços,2025-03-17,6215.85
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Pagamento de serviços,2025-05-28,4845.82
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Pagamento de serviços,2025-05-30,5028.79
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Pagamento de serviços,2025-06-11,7518.93
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Pagamento de serviços,2025-06-17,9418.0
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Pagamento de serviços,2025-06-20,7456.56
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Pagamento de serviços,2025-06-28,9813.58
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Pagamento de serviços,2025-07-02,9764.21
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Pagamento de serviços,2025-08-04,2667.04
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Pagamento de serviços,2025-08-09,9332.5
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Recebimento de fatura,2025-03-09,3889.26
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Recebimento de fatura,2025-03-13,8485.84
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Recebimento de fatura,2025-04-20,2949.6
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Recebimento de fatura,2025-05-25,3497.96
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Recebimento de fatura,2025-05-30,8086.99
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Recebimento de fatura,2025-06-01,308.4
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Recebimento de fatura,2025-06-06,7860.7
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Recebimento de fatura,2025-06-12,788.59
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Recebimento de fatura,2025-06-28,3324.52
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Recebimento de fatura,2025-07-04,2141.71
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Recebimento de fatura,2025-07-23,2184.48
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Recebimento de fatura,2025-07-27,1497.11
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Recebimento de fatura,2025-07-31,10222.04
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Transferência bancária,2025-02-25,5057.13
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Transferência bancária,2025-04-10,8613.72
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Transferência bancária,2025-04-16,6022.34
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Transferência bancária,2025-04-20,7900.75
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Transferência bancária,2025-04-25,9516.23
+959e70a4-d214-4551-a6c5-29d5f3e6adbc,Transferência bancária,2025-06-01,6608.5
+991d3b46-a71c-4769-83c6-180fa4946ff4,Compra de produto,2025-03-04,8429.3
+991d3b46-a71c-4769-83c6-180fa4946ff4,Compra de produto,2025-03-26,5470.94
+991d3b46-a71c-4769-83c6-180fa4946ff4,Compra de produto,2025-04-10,6182.9
+991d3b46-a71c-4769-83c6-180fa4946ff4,Compra de produto,2025-04-27,2760.57
+991d3b46-a71c-4769-83c6-180fa4946ff4,Compra de produto,2025-06-05,4063.62
+991d3b46-a71c-4769-83c6-180fa4946ff4,Compra de produto,2025-06-10,3241.6
+991d3b46-a71c-4769-83c6-180fa4946ff4,Compra de produto,2025-06-11,2366.18
+991d3b46-a71c-4769-83c6-180fa4946ff4,Compra de produto,2025-06-13,3179.05
+991d3b46-a71c-4769-83c6-180fa4946ff4,Compra de produto,2025-06-17,3641.57
+991d3b46-a71c-4769-83c6-180fa4946ff4,Compra de produto,2025-06-18,4669.24
+991d3b46-a71c-4769-83c6-180fa4946ff4,Compra de produto,2025-06-22,9271.63
+991d3b46-a71c-4769-83c6-180fa4946ff4,Compra de produto,2025-07-02,6746.35
+991d3b46-a71c-4769-83c6-180fa4946ff4,Compra de produto,2025-08-02,7383.83
+991d3b46-a71c-4769-83c6-180fa4946ff4,Compra de produto,2025-08-15,9990.23
+991d3b46-a71c-4769-83c6-180fa4946ff4,Compra de produto,2025-08-16,7617.92
+991d3b46-a71c-4769-83c6-180fa4946ff4,Compra de produto,2025-08-19,9181.05
+991d3b46-a71c-4769-83c6-180fa4946ff4,Depósito em conta,2025-02-23,3591.44
+991d3b46-a71c-4769-83c6-180fa4946ff4,Depósito em conta,2025-03-25,6096.51
+991d3b46-a71c-4769-83c6-180fa4946ff4,Depósito em conta,2025-04-07,5269.15
+991d3b46-a71c-4769-83c6-180fa4946ff4,Depósito em conta,2025-04-16,1727.58
+991d3b46-a71c-4769-83c6-180fa4946ff4,Depósito em conta,2025-04-17,1278.21
+991d3b46-a71c-4769-83c6-180fa4946ff4,Depósito em conta,2025-04-18,7827.18
+991d3b46-a71c-4769-83c6-180fa4946ff4,Depósito em conta,2025-05-06,6717.84
+991d3b46-a71c-4769-83c6-180fa4946ff4,Depósito em conta,2025-06-29,2932.81
+991d3b46-a71c-4769-83c6-180fa4946ff4,Depósito em conta,2025-07-02,162.92
+991d3b46-a71c-4769-83c6-180fa4946ff4,Depósito em conta,2025-07-15,9924.13
+991d3b46-a71c-4769-83c6-180fa4946ff4,Depósito em conta,2025-07-18,9633.07
+991d3b46-a71c-4769-83c6-180fa4946ff4,Depósito em conta,2025-07-21,9463.02
+991d3b46-a71c-4769-83c6-180fa4946ff4,Depósito em conta,2025-07-26,9759.67
+991d3b46-a71c-4769-83c6-180fa4946ff4,Depósito em conta,2025-07-29,933.28
+991d3b46-a71c-4769-83c6-180fa4946ff4,Depósito em conta,2025-08-10,6789.37
+991d3b46-a71c-4769-83c6-180fa4946ff4,Depósito em conta,2025-08-16,12711.53
+991d3b46-a71c-4769-83c6-180fa4946ff4,Pagamento de fornecedor,2025-03-02,6779.73
+991d3b46-a71c-4769-83c6-180fa4946ff4,Pagamento de fornecedor,2025-03-31,2439.47
+991d3b46-a71c-4769-83c6-180fa4946ff4,Pagamento de fornecedor,2025-04-17,209.03
+991d3b46-a71c-4769-83c6-180fa4946ff4,Pagamento de fornecedor,2025-04-30,7000.29
+991d3b46-a71c-4769-83c6-180fa4946ff4,Pagamento de fornecedor,2025-05-07,5899.72
+991d3b46-a71c-4769-83c6-180fa4946ff4,Pagamento de fornecedor,2025-05-18,2432.07
+991d3b46-a71c-4769-83c6-180fa4946ff4,Pagamento de fornecedor,2025-05-29,7220.49
+991d3b46-a71c-4769-83c6-180fa4946ff4,Pagamento de fornecedor,2025-06-03,7862.89
+991d3b46-a71c-4769-83c6-180fa4946ff4,Pagamento de fornecedor,2025-06-09,4876.67
+991d3b46-a71c-4769-83c6-180fa4946ff4,Pagamento de fornecedor,2025-06-16,815.75
+991d3b46-a71c-4769-83c6-180fa4946ff4,Pagamento de fornecedor,2025-07-06,3536.83
+991d3b46-a71c-4769-83c6-180fa4946ff4,Pagamento de fornecedor,2025-07-19,542.65
+991d3b46-a71c-4769-83c6-180fa4946ff4,Pagamento de fornecedor,2025-08-05,6738.76
+991d3b46-a71c-4769-83c6-180fa4946ff4,Pagamento de fornecedor,2025-08-07,5133.67
+991d3b46-a71c-4769-83c6-180fa4946ff4,Pagamento de fornecedor,2025-08-10,2989.9
+991d3b46-a71c-4769-83c6-180fa4946ff4,Pagamento de serviços,2025-04-04,9359.41
+991d3b46-a71c-4769-83c6-180fa4946ff4,Pagamento de serviços,2025-04-14,6680.52
+991d3b46-a71c-4769-83c6-180fa4946ff4,Pagamento de serviços,2025-04-17,9389.07
+991d3b46-a71c-4769-83c6-180fa4946ff4,Pagamento de serviços,2025-04-26,7449.12
+991d3b46-a71c-4769-83c6-180fa4946ff4,Pagamento de serviços,2025-05-01,2291.39
+991d3b46-a71c-4769-83c6-180fa4946ff4,Pagamento de serviços,2025-05-23,8356.34
+991d3b46-a71c-4769-83c6-180fa4946ff4,Pagamento de serviços,2025-05-25,4588.92
+991d3b46-a71c-4769-83c6-180fa4946ff4,Pagamento de serviços,2025-06-08,2366.02
+991d3b46-a71c-4769-83c6-180fa4946ff4,Pagamento de serviços,2025-06-18,6158.47
+991d3b46-a71c-4769-83c6-180fa4946ff4,Pagamento de serviços,2025-07-14,5209.76
+991d3b46-a71c-4769-83c6-180fa4946ff4,Pagamento de serviços,2025-08-06,2704.18
+991d3b46-a71c-4769-83c6-180fa4946ff4,Recebimento de fatura,2025-02-21,6346.14
+991d3b46-a71c-4769-83c6-180fa4946ff4,Recebimento de fatura,2025-03-05,1627.69
+991d3b46-a71c-4769-83c6-180fa4946ff4,Recebimento de fatura,2025-03-08,4872.79
+991d3b46-a71c-4769-83c6-180fa4946ff4,Recebimento de fatura,2025-03-11,7393.52
+991d3b46-a71c-4769-83c6-180fa4946ff4,Recebimento de fatura,2025-03-15,7203.73
+991d3b46-a71c-4769-83c6-180fa4946ff4,Recebimento de fatura,2025-03-21,5704.77
+991d3b46-a71c-4769-83c6-180fa4946ff4,Recebimento de fatura,2025-03-25,7772.17
+991d3b46-a71c-4769-83c6-180fa4946ff4,Recebimento de fatura,2025-04-14,2564.75
+991d3b46-a71c-4769-83c6-180fa4946ff4,Recebimento de fatura,2025-04-20,8961.6
+991d3b46-a71c-4769-83c6-180fa4946ff4,Recebimento de fatura,2025-04-24,1680.11
+991d3b46-a71c-4769-83c6-180fa4946ff4,Recebimento de fatura,2025-05-12,6309.64
+991d3b46-a71c-4769-83c6-180fa4946ff4,Recebimento de fatura,2025-05-22,1886.3
+991d3b46-a71c-4769-83c6-180fa4946ff4,Recebimento de fatura,2025-06-01,4635.34
+991d3b46-a71c-4769-83c6-180fa4946ff4,Recebimento de fatura,2025-07-09,4389.83
+991d3b46-a71c-4769-83c6-180fa4946ff4,Recebimento de fatura,2025-07-14,7350.86
+991d3b46-a71c-4769-83c6-180fa4946ff4,Recebimento de fatura,2025-07-24,8044.29
+991d3b46-a71c-4769-83c6-180fa4946ff4,Transferência bancária,2025-03-14,2494.0
+991d3b46-a71c-4769-83c6-180fa4946ff4,Transferência bancária,2025-04-06,6079.84
+991d3b46-a71c-4769-83c6-180fa4946ff4,Transferência bancária,2025-04-08,8326.88
+991d3b46-a71c-4769-83c6-180fa4946ff4,Transferência bancária,2025-04-17,1221.13
+991d3b46-a71c-4769-83c6-180fa4946ff4,Transferência bancária,2025-04-28,8383.89
+991d3b46-a71c-4769-83c6-180fa4946ff4,Transferência bancária,2025-05-04,3318.52
+991d3b46-a71c-4769-83c6-180fa4946ff4,Transferência bancária,2025-05-11,393.55
+991d3b46-a71c-4769-83c6-180fa4946ff4,Transferência bancária,2025-05-28,6852.27
+991d3b46-a71c-4769-83c6-180fa4946ff4,Transferência bancária,2025-06-07,6478.68
+991d3b46-a71c-4769-83c6-180fa4946ff4,Transferência bancária,2025-06-24,1997.01
+991d3b46-a71c-4769-83c6-180fa4946ff4,Transferência bancária,2025-07-08,8847.77
+991d3b46-a71c-4769-83c6-180fa4946ff4,Transferência bancária,2025-07-09,5718.87
+991d3b46-a71c-4769-83c6-180fa4946ff4,Transferência bancária,2025-08-11,3073.73
+991d3b46-a71c-4769-83c6-180fa4946ff4,Transferência bancária,2025-08-12,1955.65
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Compra de produto,2025-02-22,1646.8
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Compra de produto,2025-03-18,6565.46
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Compra de produto,2025-03-25,6604.82
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Compra de produto,2025-04-07,5996.59
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Compra de produto,2025-04-11,4155.52
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Compra de produto,2025-04-28,1658.27
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Compra de produto,2025-05-16,3514.59
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Compra de produto,2025-06-17,5529.08
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Compra de produto,2025-06-18,427.22
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Compra de produto,2025-07-14,9841.77
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Compra de produto,2025-07-16,6851.33
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Compra de produto,2025-07-22,7306.78
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Compra de produto,2025-07-30,2551.59
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Compra de produto,2025-08-06,4090.12
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Compra de produto,2025-08-09,532.26
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Compra de produto,2025-08-10,7110.48
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Compra de produto,2025-08-13,1659.17
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Depósito em conta,2025-02-23,3854.96
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Depósito em conta,2025-03-08,9027.33
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Depósito em conta,2025-03-19,6027.9
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Depósito em conta,2025-04-05,2518.59
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Depósito em conta,2025-04-06,8856.09
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Depósito em conta,2025-04-25,7394.76
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Depósito em conta,2025-05-09,2724.46
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Depósito em conta,2025-05-11,6082.65
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Depósito em conta,2025-06-04,8837.83
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Depósito em conta,2025-06-22,5362.14
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Depósito em conta,2025-07-15,9580.02
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Depósito em conta,2025-07-21,1849.12
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Depósito em conta,2025-08-06,1878.94
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Pagamento de fornecedor,2025-02-23,7428.66
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Pagamento de fornecedor,2025-03-11,1035.19
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Pagamento de fornecedor,2025-04-18,4105.35
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Pagamento de fornecedor,2025-05-05,5368.97
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Pagamento de fornecedor,2025-05-30,4719.32
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Pagamento de fornecedor,2025-06-07,5839.92
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Pagamento de fornecedor,2025-06-23,996.86
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Pagamento de fornecedor,2025-07-02,4648.5
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Pagamento de fornecedor,2025-07-13,8316.12
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Pagamento de fornecedor,2025-07-17,7358.81
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Pagamento de fornecedor,2025-07-21,8666.67
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Pagamento de fornecedor,2025-08-06,8425.63
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Pagamento de fornecedor,2025-08-09,974.09
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Pagamento de serviços,2025-03-08,4848.37
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Pagamento de serviços,2025-03-21,3563.57
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Pagamento de serviços,2025-04-04,19467.559999999998
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Pagamento de serviços,2025-05-07,5552.12
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Pagamento de serviços,2025-05-23,6808.68
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Pagamento de serviços,2025-05-30,8129.62
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Pagamento de serviços,2025-06-10,6900.4
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Pagamento de serviços,2025-06-16,9824.21
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Pagamento de serviços,2025-06-27,4232.34
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Pagamento de serviços,2025-07-28,6957.76
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Pagamento de serviços,2025-08-04,3148.21
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Recebimento de fatura,2025-03-24,7584.31
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Recebimento de fatura,2025-04-03,5115.19
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Recebimento de fatura,2025-04-09,9651.94
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Recebimento de fatura,2025-04-23,5766.14
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Recebimento de fatura,2025-04-25,2890.73
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Recebimento de fatura,2025-06-01,1312.64
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Recebimento de fatura,2025-06-03,837.52
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Recebimento de fatura,2025-06-10,7245.92
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Recebimento de fatura,2025-07-09,1650.28
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Recebimento de fatura,2025-07-21,9710.07
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Transferência bancária,2025-03-24,7939.84
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Transferência bancária,2025-04-07,2496.03
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Transferência bancária,2025-04-13,8201.9
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Transferência bancária,2025-06-05,2584.86
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Transferência bancária,2025-06-10,8911.53
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Transferência bancária,2025-06-15,8101.15
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Transferência bancária,2025-06-21,7785.78
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Transferência bancária,2025-06-24,8318.47
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Transferência bancária,2025-07-04,7152.45
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Transferência bancária,2025-07-11,3470.44
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Transferência bancária,2025-07-31,7910.16
+a2e24fa2-f051-4e9b-afb6-985cdbb1370c,Transferência bancária,2025-08-10,508.97
+a3a09598-6624-43a7-96b6-cd57505f9877,Compra de produto,2025-02-22,3358.19
+a3a09598-6624-43a7-96b6-cd57505f9877,Compra de produto,2025-02-28,6606.41
+a3a09598-6624-43a7-96b6-cd57505f9877,Compra de produto,2025-04-20,2554.02
+a3a09598-6624-43a7-96b6-cd57505f9877,Compra de produto,2025-06-14,7877.41
+a3a09598-6624-43a7-96b6-cd57505f9877,Compra de produto,2025-06-20,7717.57
+a3a09598-6624-43a7-96b6-cd57505f9877,Compra de produto,2025-06-30,7642.4
+a3a09598-6624-43a7-96b6-cd57505f9877,Compra de produto,2025-07-06,809.44
+a3a09598-6624-43a7-96b6-cd57505f9877,Compra de produto,2025-07-30,7829.47
+a3a09598-6624-43a7-96b6-cd57505f9877,Compra de produto,2025-08-02,4513.12
+a3a09598-6624-43a7-96b6-cd57505f9877,Depósito em conta,2025-03-18,7439.98
+a3a09598-6624-43a7-96b6-cd57505f9877,Depósito em conta,2025-04-07,3131.07
+a3a09598-6624-43a7-96b6-cd57505f9877,Depósito em conta,2025-04-13,1667.03
+a3a09598-6624-43a7-96b6-cd57505f9877,Depósito em conta,2025-04-14,9118.22
+a3a09598-6624-43a7-96b6-cd57505f9877,Depósito em conta,2025-04-19,9122.91
+a3a09598-6624-43a7-96b6-cd57505f9877,Depósito em conta,2025-05-02,8314.09
+a3a09598-6624-43a7-96b6-cd57505f9877,Depósito em conta,2025-05-08,6146.88
+a3a09598-6624-43a7-96b6-cd57505f9877,Depósito em conta,2025-05-24,2296.95
+a3a09598-6624-43a7-96b6-cd57505f9877,Depósito em conta,2025-07-19,8597.18
+a3a09598-6624-43a7-96b6-cd57505f9877,Depósito em conta,2025-07-22,3823.83
+a3a09598-6624-43a7-96b6-cd57505f9877,Pagamento de fornecedor,2025-02-28,8300.96
+a3a09598-6624-43a7-96b6-cd57505f9877,Pagamento de fornecedor,2025-04-09,3925.01
+a3a09598-6624-43a7-96b6-cd57505f9877,Pagamento de fornecedor,2025-04-12,8633.77
+a3a09598-6624-43a7-96b6-cd57505f9877,Pagamento de fornecedor,2025-04-14,4008.15
+a3a09598-6624-43a7-96b6-cd57505f9877,Pagamento de fornecedor,2025-04-23,1462.38
+a3a09598-6624-43a7-96b6-cd57505f9877,Pagamento de fornecedor,2025-06-07,1169.96
+a3a09598-6624-43a7-96b6-cd57505f9877,Pagamento de fornecedor,2025-06-20,1868.49
+a3a09598-6624-43a7-96b6-cd57505f9877,Pagamento de fornecedor,2025-06-25,9710.47
+a3a09598-6624-43a7-96b6-cd57505f9877,Pagamento de fornecedor,2025-06-28,2594.41
+a3a09598-6624-43a7-96b6-cd57505f9877,Pagamento de fornecedor,2025-07-04,2042.9
+a3a09598-6624-43a7-96b6-cd57505f9877,Pagamento de fornecedor,2025-07-10,4799.46
+a3a09598-6624-43a7-96b6-cd57505f9877,Pagamento de fornecedor,2025-07-20,8778.41
+a3a09598-6624-43a7-96b6-cd57505f9877,Pagamento de fornecedor,2025-07-24,2707.35
+a3a09598-6624-43a7-96b6-cd57505f9877,Pagamento de fornecedor,2025-07-31,3175.77
+a3a09598-6624-43a7-96b6-cd57505f9877,Pagamento de serviços,2025-02-21,3284.91
+a3a09598-6624-43a7-96b6-cd57505f9877,Pagamento de serviços,2025-03-04,9742.18
+a3a09598-6624-43a7-96b6-cd57505f9877,Pagamento de serviços,2025-03-07,3594.36
+a3a09598-6624-43a7-96b6-cd57505f9877,Pagamento de serviços,2025-03-21,2214.46
+a3a09598-6624-43a7-96b6-cd57505f9877,Pagamento de serviços,2025-03-22,6130.92
+a3a09598-6624-43a7-96b6-cd57505f9877,Pagamento de serviços,2025-04-01,7298.38
+a3a09598-6624-43a7-96b6-cd57505f9877,Pagamento de serviços,2025-04-16,3587.01
+a3a09598-6624-43a7-96b6-cd57505f9877,Pagamento de serviços,2025-04-18,2417.65
+a3a09598-6624-43a7-96b6-cd57505f9877,Pagamento de serviços,2025-04-21,2189.36
+a3a09598-6624-43a7-96b6-cd57505f9877,Pagamento de serviços,2025-05-12,5749.76
+a3a09598-6624-43a7-96b6-cd57505f9877,Pagamento de serviços,2025-05-14,5397.09
+a3a09598-6624-43a7-96b6-cd57505f9877,Pagamento de serviços,2025-05-18,2321.98
+a3a09598-6624-43a7-96b6-cd57505f9877,Pagamento de serviços,2025-06-16,837.47
+a3a09598-6624-43a7-96b6-cd57505f9877,Pagamento de serviços,2025-06-21,5677.1
+a3a09598-6624-43a7-96b6-cd57505f9877,Pagamento de serviços,2025-08-08,1825.35
+a3a09598-6624-43a7-96b6-cd57505f9877,Pagamento de serviços,2025-08-14,6568.56
+a3a09598-6624-43a7-96b6-cd57505f9877,Recebimento de fatura,2025-03-09,4044.75
+a3a09598-6624-43a7-96b6-cd57505f9877,Recebimento de fatura,2025-03-19,6592.76
+a3a09598-6624-43a7-96b6-cd57505f9877,Recebimento de fatura,2025-03-27,2853.41
+a3a09598-6624-43a7-96b6-cd57505f9877,Recebimento de fatura,2025-04-02,8948.94
+a3a09598-6624-43a7-96b6-cd57505f9877,Recebimento de fatura,2025-04-19,8497.76
+a3a09598-6624-43a7-96b6-cd57505f9877,Recebimento de fatura,2025-04-27,3990.33
+a3a09598-6624-43a7-96b6-cd57505f9877,Recebimento de fatura,2025-05-21,2674.03
+a3a09598-6624-43a7-96b6-cd57505f9877,Recebimento de fatura,2025-05-25,5499.81
+a3a09598-6624-43a7-96b6-cd57505f9877,Recebimento de fatura,2025-05-29,847.08
+a3a09598-6624-43a7-96b6-cd57505f9877,Recebimento de fatura,2025-06-04,6837.93
+a3a09598-6624-43a7-96b6-cd57505f9877,Recebimento de fatura,2025-06-23,1095.14
+a3a09598-6624-43a7-96b6-cd57505f9877,Recebimento de fatura,2025-07-05,3232.23
+a3a09598-6624-43a7-96b6-cd57505f9877,Recebimento de fatura,2025-07-14,5199.24
+a3a09598-6624-43a7-96b6-cd57505f9877,Recebimento de fatura,2025-07-29,3508.31
+a3a09598-6624-43a7-96b6-cd57505f9877,Recebimento de fatura,2025-08-01,4508.29
+a3a09598-6624-43a7-96b6-cd57505f9877,Recebimento de fatura,2025-08-16,2306.26
+a3a09598-6624-43a7-96b6-cd57505f9877,Transferência bancária,2025-02-24,2512.51
+a3a09598-6624-43a7-96b6-cd57505f9877,Transferência bancária,2025-02-27,8900.33
+a3a09598-6624-43a7-96b6-cd57505f9877,Transferência bancária,2025-02-28,5862.61
+a3a09598-6624-43a7-96b6-cd57505f9877,Transferência bancária,2025-03-01,5950.13
+a3a09598-6624-43a7-96b6-cd57505f9877,Transferência bancária,2025-04-03,4958.73
+a3a09598-6624-43a7-96b6-cd57505f9877,Transferência bancária,2025-04-04,8922.61
+a3a09598-6624-43a7-96b6-cd57505f9877,Transferência bancária,2025-04-07,1542.0
+a3a09598-6624-43a7-96b6-cd57505f9877,Transferência bancária,2025-04-14,5547.71
+a3a09598-6624-43a7-96b6-cd57505f9877,Transferência bancária,2025-04-17,8063.18
+a3a09598-6624-43a7-96b6-cd57505f9877,Transferência bancária,2025-04-22,7429.72
+a3a09598-6624-43a7-96b6-cd57505f9877,Transferência bancária,2025-04-25,984.59
+a3a09598-6624-43a7-96b6-cd57505f9877,Transferência bancária,2025-05-02,3930.86
+a3a09598-6624-43a7-96b6-cd57505f9877,Transferência bancária,2025-05-25,9334.44
+a3a09598-6624-43a7-96b6-cd57505f9877,Transferência bancária,2025-06-02,6886.04
+a3a09598-6624-43a7-96b6-cd57505f9877,Transferência bancária,2025-06-30,9494.89
+a3a09598-6624-43a7-96b6-cd57505f9877,Transferência bancária,2025-07-05,174.57
+a3a09598-6624-43a7-96b6-cd57505f9877,Transferência bancária,2025-07-06,2722.16
+a3a09598-6624-43a7-96b6-cd57505f9877,Transferência bancária,2025-07-08,5958.71
+a3a09598-6624-43a7-96b6-cd57505f9877,Transferência bancária,2025-08-07,5195.69
+a3a09598-6624-43a7-96b6-cd57505f9877,Transferência bancária,2025-08-15,1869.05
+aea77a94-126a-43e5-b717-4f8f02eb684e,Compra de produto,2025-02-26,3033.41
+aea77a94-126a-43e5-b717-4f8f02eb684e,Compra de produto,2025-03-10,2669.97
+aea77a94-126a-43e5-b717-4f8f02eb684e,Compra de produto,2025-03-22,5188.96
+aea77a94-126a-43e5-b717-4f8f02eb684e,Compra de produto,2025-04-11,2131.8
+aea77a94-126a-43e5-b717-4f8f02eb684e,Compra de produto,2025-05-20,231.5
+aea77a94-126a-43e5-b717-4f8f02eb684e,Compra de produto,2025-06-11,3689.45
+aea77a94-126a-43e5-b717-4f8f02eb684e,Compra de produto,2025-06-14,2158.52
+aea77a94-126a-43e5-b717-4f8f02eb684e,Compra de produto,2025-06-16,4219.41
+aea77a94-126a-43e5-b717-4f8f02eb684e,Compra de produto,2025-06-19,2151.27
+aea77a94-126a-43e5-b717-4f8f02eb684e,Compra de produto,2025-06-21,5202.25
+aea77a94-126a-43e5-b717-4f8f02eb684e,Compra de produto,2025-06-25,8818.15
+aea77a94-126a-43e5-b717-4f8f02eb684e,Compra de produto,2025-07-04,4983.36
+aea77a94-126a-43e5-b717-4f8f02eb684e,Compra de produto,2025-07-09,1113.95
+aea77a94-126a-43e5-b717-4f8f02eb684e,Compra de produto,2025-07-17,15610.04
+aea77a94-126a-43e5-b717-4f8f02eb684e,Depósito em conta,2025-03-12,368.17
+aea77a94-126a-43e5-b717-4f8f02eb684e,Depósito em conta,2025-04-14,6331.86
+aea77a94-126a-43e5-b717-4f8f02eb684e,Depósito em conta,2025-05-19,7227.99
+aea77a94-126a-43e5-b717-4f8f02eb684e,Depósito em conta,2025-05-23,2090.42
+aea77a94-126a-43e5-b717-4f8f02eb684e,Depósito em conta,2025-05-25,1232.97
+aea77a94-126a-43e5-b717-4f8f02eb684e,Depósito em conta,2025-05-28,8742.13
+aea77a94-126a-43e5-b717-4f8f02eb684e,Depósito em conta,2025-06-22,7040.43
+aea77a94-126a-43e5-b717-4f8f02eb684e,Depósito em conta,2025-06-23,3921.27
+aea77a94-126a-43e5-b717-4f8f02eb684e,Depósito em conta,2025-06-24,7643.21
+aea77a94-126a-43e5-b717-4f8f02eb684e,Depósito em conta,2025-07-29,159.16
+aea77a94-126a-43e5-b717-4f8f02eb684e,Depósito em conta,2025-08-03,3913.44
+aea77a94-126a-43e5-b717-4f8f02eb684e,Depósito em conta,2025-08-13,3407.03
+aea77a94-126a-43e5-b717-4f8f02eb684e,Pagamento de fornecedor,2025-02-24,8087.66
+aea77a94-126a-43e5-b717-4f8f02eb684e,Pagamento de fornecedor,2025-02-25,3910.02
+aea77a94-126a-43e5-b717-4f8f02eb684e,Pagamento de fornecedor,2025-03-10,6296.09
+aea77a94-126a-43e5-b717-4f8f02eb684e,Pagamento de fornecedor,2025-03-26,7358.61
+aea77a94-126a-43e5-b717-4f8f02eb684e,Pagamento de fornecedor,2025-04-15,4164.65
+aea77a94-126a-43e5-b717-4f8f02eb684e,Pagamento de fornecedor,2025-04-27,6123.27
+aea77a94-126a-43e5-b717-4f8f02eb684e,Pagamento de fornecedor,2025-06-14,3091.35
+aea77a94-126a-43e5-b717-4f8f02eb684e,Pagamento de fornecedor,2025-06-28,1139.2
+aea77a94-126a-43e5-b717-4f8f02eb684e,Pagamento de fornecedor,2025-07-02,16356.64
+aea77a94-126a-43e5-b717-4f8f02eb684e,Pagamento de fornecedor,2025-07-04,504.45
+aea77a94-126a-43e5-b717-4f8f02eb684e,Pagamento de fornecedor,2025-07-15,8803.98
+aea77a94-126a-43e5-b717-4f8f02eb684e,Pagamento de fornecedor,2025-07-16,8892.31
+aea77a94-126a-43e5-b717-4f8f02eb684e,Pagamento de fornecedor,2025-07-31,1983.37
+aea77a94-126a-43e5-b717-4f8f02eb684e,Pagamento de fornecedor,2025-08-01,4196.47
+aea77a94-126a-43e5-b717-4f8f02eb684e,Pagamento de fornecedor,2025-08-16,8214.26
+aea77a94-126a-43e5-b717-4f8f02eb684e,Pagamento de serviços,2025-03-06,7647.54
+aea77a94-126a-43e5-b717-4f8f02eb684e,Pagamento de serviços,2025-04-03,894.37
+aea77a94-126a-43e5-b717-4f8f02eb684e,Pagamento de serviços,2025-04-10,8783.86
+aea77a94-126a-43e5-b717-4f8f02eb684e,Pagamento de serviços,2025-05-03,8635.42
+aea77a94-126a-43e5-b717-4f8f02eb684e,Pagamento de serviços,2025-07-14,2119.94
+aea77a94-126a-43e5-b717-4f8f02eb684e,Pagamento de serviços,2025-07-19,2812.71
+aea77a94-126a-43e5-b717-4f8f02eb684e,Pagamento de serviços,2025-08-06,616.94
+aea77a94-126a-43e5-b717-4f8f02eb684e,Recebimento de fatura,2025-02-22,9142.86
+aea77a94-126a-43e5-b717-4f8f02eb684e,Recebimento de fatura,2025-03-11,5065.05
+aea77a94-126a-43e5-b717-4f8f02eb684e,Recebimento de fatura,2025-03-24,8164.87
+aea77a94-126a-43e5-b717-4f8f02eb684e,Recebimento de fatura,2025-05-26,5371.73
+aea77a94-126a-43e5-b717-4f8f02eb684e,Recebimento de fatura,2025-06-01,2113.69
+aea77a94-126a-43e5-b717-4f8f02eb684e,Recebimento de fatura,2025-06-09,6242.23
+aea77a94-126a-43e5-b717-4f8f02eb684e,Recebimento de fatura,2025-06-14,5127.94
+aea77a94-126a-43e5-b717-4f8f02eb684e,Recebimento de fatura,2025-06-20,7110.9
+aea77a94-126a-43e5-b717-4f8f02eb684e,Recebimento de fatura,2025-06-24,5304.48
+aea77a94-126a-43e5-b717-4f8f02eb684e,Recebimento de fatura,2025-07-20,9192.85
+aea77a94-126a-43e5-b717-4f8f02eb684e,Transferência bancária,2025-02-22,6636.14
+aea77a94-126a-43e5-b717-4f8f02eb684e,Transferência bancária,2025-02-26,9631.31
+aea77a94-126a-43e5-b717-4f8f02eb684e,Transferência bancária,2025-03-01,3861.33
+aea77a94-126a-43e5-b717-4f8f02eb684e,Transferência bancária,2025-04-20,666.82
+aea77a94-126a-43e5-b717-4f8f02eb684e,Transferência bancária,2025-04-25,161.98
+aea77a94-126a-43e5-b717-4f8f02eb684e,Transferência bancária,2025-05-09,3144.09
+aea77a94-126a-43e5-b717-4f8f02eb684e,Transferência bancária,2025-05-25,7495.29
+aea77a94-126a-43e5-b717-4f8f02eb684e,Transferência bancária,2025-06-17,2287.96
+aea77a94-126a-43e5-b717-4f8f02eb684e,Transferência bancária,2025-06-22,7672.25
+aea77a94-126a-43e5-b717-4f8f02eb684e,Transferência bancária,2025-07-07,1641.86
+aea77a94-126a-43e5-b717-4f8f02eb684e,Transferência bancária,2025-07-10,811.9
+aea77a94-126a-43e5-b717-4f8f02eb684e,Transferência bancária,2025-07-11,297.73
+aea77a94-126a-43e5-b717-4f8f02eb684e,Transferência bancária,2025-08-19,8333.57
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Compra de produto,2025-02-26,7762.34
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Compra de produto,2025-03-10,2865.66
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Compra de produto,2025-03-12,4059.31
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Compra de produto,2025-03-16,9502.91
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Compra de produto,2025-04-08,1191.42
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Compra de produto,2025-04-13,3616.35
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Compra de produto,2025-04-21,719.22
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Compra de produto,2025-04-26,1881.08
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Compra de produto,2025-05-15,7099.8
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Compra de produto,2025-05-24,8338.189999999999
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Compra de produto,2025-06-01,3376.24
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Compra de produto,2025-06-13,4168.35
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Compra de produto,2025-06-16,7680.54
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Compra de produto,2025-06-23,7890.17
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Depósito em conta,2025-03-06,9888.73
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Depósito em conta,2025-03-23,12464.59
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Depósito em conta,2025-04-06,6119.4
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Depósito em conta,2025-04-22,9355.87
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Depósito em conta,2025-05-07,2448.5
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Depósito em conta,2025-05-27,7677.89
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Depósito em conta,2025-05-28,8910.86
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Depósito em conta,2025-05-31,951.56
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Depósito em conta,2025-06-10,9149.91
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Depósito em conta,2025-06-13,3983.77
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Depósito em conta,2025-06-28,2258.83
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Depósito em conta,2025-07-13,9765.07
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Depósito em conta,2025-07-29,5899.26
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Depósito em conta,2025-08-06,2475.26
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Pagamento de fornecedor,2025-03-04,5482.48
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Pagamento de fornecedor,2025-03-16,2699.49
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Pagamento de fornecedor,2025-03-22,5890.0
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Pagamento de fornecedor,2025-04-06,5139.99
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Pagamento de fornecedor,2025-04-09,5405.96
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Pagamento de fornecedor,2025-04-28,8252.98
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Pagamento de fornecedor,2025-05-14,4092.78
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Pagamento de fornecedor,2025-05-15,5506.36
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Pagamento de fornecedor,2025-05-17,7348.26
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Pagamento de fornecedor,2025-05-31,1534.33
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Pagamento de fornecedor,2025-06-02,1685.34
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Pagamento de fornecedor,2025-07-05,7412.43
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Pagamento de fornecedor,2025-07-12,4190.77
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Pagamento de fornecedor,2025-07-13,8248.15
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Pagamento de fornecedor,2025-07-22,3210.3
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Pagamento de fornecedor,2025-08-02,7231.38
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Pagamento de fornecedor,2025-08-12,7399.07
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Pagamento de fornecedor,2025-08-15,5111.57
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Pagamento de serviços,2025-02-24,1197.87
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Pagamento de serviços,2025-03-16,9648.83
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Pagamento de serviços,2025-03-23,8952.14
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Pagamento de serviços,2025-03-27,843.64
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Pagamento de serviços,2025-04-19,9901.38
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Pagamento de serviços,2025-05-05,7972.59
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Recebimento de fatura,2025-04-02,9044.27
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Recebimento de fatura,2025-04-05,8499.07
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Recebimento de fatura,2025-04-18,6474.94
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Recebimento de fatura,2025-04-23,230.34
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Recebimento de fatura,2025-05-03,1408.2
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Recebimento de fatura,2025-05-10,9544.12
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Recebimento de fatura,2025-05-19,6860.78
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Recebimento de fatura,2025-06-06,2923.93
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Recebimento de fatura,2025-06-10,950.74
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Recebimento de fatura,2025-06-13,3088.37
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Recebimento de fatura,2025-06-19,6598.17
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Recebimento de fatura,2025-07-11,5263.46
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Recebimento de fatura,2025-07-23,8667.32
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Transferência bancária,2025-02-25,8559.27
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Transferência bancária,2025-03-02,430.05
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Transferência bancária,2025-03-10,6366.32
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Transferência bancária,2025-03-12,6586.96
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Transferência bancária,2025-04-06,3046.15
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Transferência bancária,2025-04-22,3488.1
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Transferência bancária,2025-04-25,12508.73
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Transferência bancária,2025-05-02,9669.9
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Transferência bancária,2025-05-05,9118.56
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Transferência bancária,2025-05-08,932.61
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Transferência bancária,2025-05-21,8160.24
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Transferência bancária,2025-05-23,3785.95
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Transferência bancária,2025-06-17,5094.79
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Transferência bancária,2025-06-19,3057.55
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Transferência bancária,2025-06-30,6007.62
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Transferência bancária,2025-07-08,9745.43
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Transferência bancária,2025-07-18,9996.34
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Transferência bancária,2025-07-19,1594.94
+b2cf864a-7344-41dd-a5ac-745e4d71c68c,Transferência bancária,2025-08-09,1390.57
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Compra de produto,2025-03-25,8726.58
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Compra de produto,2025-04-27,7728.97
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Compra de produto,2025-05-19,9007.18
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Compra de produto,2025-05-28,3498.24
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Compra de produto,2025-05-31,5904.66
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Compra de produto,2025-06-26,3674.45
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Compra de produto,2025-07-08,2179.71
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Compra de produto,2025-07-26,3258.97
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Compra de produto,2025-08-09,4860.87
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Depósito em conta,2025-03-10,1956.18
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Depósito em conta,2025-04-12,3579.95
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Depósito em conta,2025-05-25,3459.5
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Pagamento de fornecedor,2025-03-05,8111.25
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Pagamento de fornecedor,2025-03-13,6510.49
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Pagamento de fornecedor,2025-03-16,7534.56
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Pagamento de fornecedor,2025-04-01,6535.04
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Pagamento de fornecedor,2025-04-09,4022.4
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Pagamento de fornecedor,2025-04-14,5989.38
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Pagamento de fornecedor,2025-04-21,5548.54
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Pagamento de fornecedor,2025-04-26,4602.87
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Pagamento de fornecedor,2025-04-27,3367.47
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Pagamento de fornecedor,2025-06-02,4279.36
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Pagamento de fornecedor,2025-06-23,6960.02
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Pagamento de fornecedor,2025-06-24,981.05
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Pagamento de fornecedor,2025-07-16,5189.83
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Pagamento de fornecedor,2025-07-24,8367.66
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Pagamento de fornecedor,2025-08-14,6105.54
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Pagamento de serviços,2025-03-02,1188.04
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Pagamento de serviços,2025-03-22,9865.53
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Pagamento de serviços,2025-03-31,5361.43
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Pagamento de serviços,2025-05-05,962.94
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Pagamento de serviços,2025-05-13,2609.65
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Pagamento de serviços,2025-06-12,8351.36
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Pagamento de serviços,2025-06-17,1867.32
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Pagamento de serviços,2025-06-20,9475.86
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Pagamento de serviços,2025-06-21,5791.49
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Pagamento de serviços,2025-06-27,9669.84
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Pagamento de serviços,2025-07-20,1102.78
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Recebimento de fatura,2025-02-23,535.49
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Recebimento de fatura,2025-02-28,9951.09
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Recebimento de fatura,2025-03-02,865.0
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Recebimento de fatura,2025-03-12,3677.73
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Recebimento de fatura,2025-04-05,5447.48
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Recebimento de fatura,2025-04-21,12115.86
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Recebimento de fatura,2025-04-22,851.74
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Recebimento de fatura,2025-05-01,6932.87
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Recebimento de fatura,2025-05-22,928.91
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Recebimento de fatura,2025-06-11,9231.67
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Recebimento de fatura,2025-06-23,2849.18
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Recebimento de fatura,2025-07-08,1600.27
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Recebimento de fatura,2025-07-13,2060.28
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Recebimento de fatura,2025-07-17,7327.71
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Recebimento de fatura,2025-07-18,7094.5
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Recebimento de fatura,2025-07-27,7928.84
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Recebimento de fatura,2025-08-17,4081.42
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Transferência bancária,2025-03-04,5217.88
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Transferência bancária,2025-03-14,869.26
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Transferência bancária,2025-04-09,11264.23
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Transferência bancária,2025-04-10,8991.78
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Transferência bancária,2025-04-18,5735.69
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Transferência bancária,2025-05-28,5598.63
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Transferência bancária,2025-06-08,9280.89
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Transferência bancária,2025-06-22,1101.11
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Transferência bancária,2025-06-27,1783.41
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Transferência bancária,2025-07-02,3716.57
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Transferência bancária,2025-07-19,1883.31
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Transferência bancária,2025-07-26,1128.44
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Transferência bancária,2025-08-03,8594.57
+b3a2a1e6-2907-44e4-8d77-85fa618ea834,Transferência bancária,2025-08-09,7467.58
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Compra de produto,2025-02-27,6181.75
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Compra de produto,2025-02-28,1628.58
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Compra de produto,2025-03-12,4946.68
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Compra de produto,2025-04-07,7274.74
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Compra de produto,2025-04-19,5246.3
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Compra de produto,2025-04-26,2531.59
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Compra de produto,2025-05-03,3335.98
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Compra de produto,2025-05-12,670.4
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Compra de produto,2025-05-30,8515.7
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Compra de produto,2025-06-04,2213.14
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Compra de produto,2025-06-23,3573.28
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Compra de produto,2025-07-03,2203.74
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Compra de produto,2025-08-10,2692.53
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Depósito em conta,2025-02-28,9448.35
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Depósito em conta,2025-03-10,6515.3
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Depósito em conta,2025-03-14,7465.87
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Depósito em conta,2025-04-06,2690.49
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Depósito em conta,2025-04-15,2801.8
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Depósito em conta,2025-04-22,3588.59
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Depósito em conta,2025-04-26,8746.11
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Depósito em conta,2025-05-05,9496.67
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Depósito em conta,2025-05-07,4453.94
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Depósito em conta,2025-05-08,3370.08
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Depósito em conta,2025-05-12,7412.72
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Depósito em conta,2025-06-01,7711.79
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Depósito em conta,2025-06-10,4595.18
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Depósito em conta,2025-06-25,9893.15
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Depósito em conta,2025-06-30,5528.77
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Depósito em conta,2025-07-10,7985.42
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Depósito em conta,2025-08-06,545.03
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Depósito em conta,2025-08-09,133.53
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Pagamento de fornecedor,2025-03-19,5795.7
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Pagamento de fornecedor,2025-05-29,3249.74
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Pagamento de fornecedor,2025-06-02,3706.69
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Pagamento de fornecedor,2025-06-18,1442.3
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Pagamento de fornecedor,2025-06-22,992.47
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Pagamento de fornecedor,2025-06-25,7830.67
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Pagamento de fornecedor,2025-07-01,7311.43
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Pagamento de fornecedor,2025-07-02,311.61
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Pagamento de fornecedor,2025-07-03,9302.05
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Pagamento de fornecedor,2025-08-17,568.68
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Pagamento de serviços,2025-02-26,7985.139999999999
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Pagamento de serviços,2025-03-02,7963.99
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Pagamento de serviços,2025-03-20,2753.45
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Pagamento de serviços,2025-03-25,3553.57
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Pagamento de serviços,2025-04-03,7370.0
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Pagamento de serviços,2025-04-05,4532.27
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Pagamento de serviços,2025-04-10,5911.78
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Pagamento de serviços,2025-04-19,7389.43
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Pagamento de serviços,2025-04-29,6147.47
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Pagamento de serviços,2025-05-14,7307.27
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Pagamento de serviços,2025-06-07,137.53
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Pagamento de serviços,2025-06-20,2072.76
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Pagamento de serviços,2025-06-26,8387.79
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Pagamento de serviços,2025-07-12,9092.45
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Pagamento de serviços,2025-07-25,783.29
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Pagamento de serviços,2025-08-10,374.14
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Pagamento de serviços,2025-08-18,5793.72
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Recebimento de fatura,2025-04-18,9819.21
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Recebimento de fatura,2025-04-27,8601.5
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Recebimento de fatura,2025-05-11,7111.47
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Recebimento de fatura,2025-06-05,7563.32
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Recebimento de fatura,2025-06-08,238.11
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Recebimento de fatura,2025-06-13,8050.64
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Recebimento de fatura,2025-06-15,335.71
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Recebimento de fatura,2025-06-24,6776.35
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Recebimento de fatura,2025-06-27,1322.48
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Recebimento de fatura,2025-07-04,841.76
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Recebimento de fatura,2025-07-13,6557.85
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Recebimento de fatura,2025-07-16,5963.68
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Recebimento de fatura,2025-08-15,1167.04
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Recebimento de fatura,2025-08-16,1363.57
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Transferência bancária,2025-02-24,9059.9
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Transferência bancária,2025-04-26,2351.68
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Transferência bancária,2025-05-03,7496.27
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Transferência bancária,2025-05-18,5585.87
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Transferência bancária,2025-05-19,5773.54
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Transferência bancária,2025-05-29,5514.51
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Transferência bancária,2025-06-04,1983.49
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Transferência bancária,2025-06-25,6001.54
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Transferência bancária,2025-07-25,651.79
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Transferência bancária,2025-07-26,9833.95
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Transferência bancária,2025-08-05,8162.05
+b64c5cdc-7b31-4421-a61a-22d56bd716fe,Transferência bancária,2025-08-07,10106.58
+b8de97bc-71f2-42e2-be90-09909bc28fec,Compra de produto,2025-03-31,7219.97
+b8de97bc-71f2-42e2-be90-09909bc28fec,Compra de produto,2025-04-27,7444.28
+b8de97bc-71f2-42e2-be90-09909bc28fec,Compra de produto,2025-05-06,7882.25
+b8de97bc-71f2-42e2-be90-09909bc28fec,Compra de produto,2025-05-07,7364.71
+b8de97bc-71f2-42e2-be90-09909bc28fec,Compra de produto,2025-05-21,6638.61
+b8de97bc-71f2-42e2-be90-09909bc28fec,Compra de produto,2025-05-22,7226.8
+b8de97bc-71f2-42e2-be90-09909bc28fec,Compra de produto,2025-05-27,2130.71
+b8de97bc-71f2-42e2-be90-09909bc28fec,Compra de produto,2025-06-01,420.5
+b8de97bc-71f2-42e2-be90-09909bc28fec,Compra de produto,2025-07-08,4019.6
+b8de97bc-71f2-42e2-be90-09909bc28fec,Compra de produto,2025-07-15,6494.43
+b8de97bc-71f2-42e2-be90-09909bc28fec,Compra de produto,2025-07-31,9618.92
+b8de97bc-71f2-42e2-be90-09909bc28fec,Compra de produto,2025-08-02,2057.8
+b8de97bc-71f2-42e2-be90-09909bc28fec,Compra de produto,2025-08-08,2898.91
+b8de97bc-71f2-42e2-be90-09909bc28fec,Compra de produto,2025-08-16,921.84
+b8de97bc-71f2-42e2-be90-09909bc28fec,Depósito em conta,2025-03-05,8935.46
+b8de97bc-71f2-42e2-be90-09909bc28fec,Depósito em conta,2025-03-09,9550.46
+b8de97bc-71f2-42e2-be90-09909bc28fec,Depósito em conta,2025-03-10,387.1
+b8de97bc-71f2-42e2-be90-09909bc28fec,Depósito em conta,2025-04-18,9490.8
+b8de97bc-71f2-42e2-be90-09909bc28fec,Depósito em conta,2025-04-22,8868.24
+b8de97bc-71f2-42e2-be90-09909bc28fec,Depósito em conta,2025-04-23,220.4
+b8de97bc-71f2-42e2-be90-09909bc28fec,Depósito em conta,2025-05-02,8760.64
+b8de97bc-71f2-42e2-be90-09909bc28fec,Depósito em conta,2025-05-05,2170.71
+b8de97bc-71f2-42e2-be90-09909bc28fec,Depósito em conta,2025-06-20,4132.29
+b8de97bc-71f2-42e2-be90-09909bc28fec,Depósito em conta,2025-06-29,7992.76
+b8de97bc-71f2-42e2-be90-09909bc28fec,Depósito em conta,2025-07-22,4902.22
+b8de97bc-71f2-42e2-be90-09909bc28fec,Depósito em conta,2025-08-14,4024.42
+b8de97bc-71f2-42e2-be90-09909bc28fec,Depósito em conta,2025-08-18,315.12
+b8de97bc-71f2-42e2-be90-09909bc28fec,Pagamento de fornecedor,2025-03-03,1346.99
+b8de97bc-71f2-42e2-be90-09909bc28fec,Pagamento de fornecedor,2025-04-19,13666.89
+b8de97bc-71f2-42e2-be90-09909bc28fec,Pagamento de fornecedor,2025-05-17,2002.99
+b8de97bc-71f2-42e2-be90-09909bc28fec,Pagamento de fornecedor,2025-05-19,1181.54
+b8de97bc-71f2-42e2-be90-09909bc28fec,Pagamento de fornecedor,2025-05-27,731.02
+b8de97bc-71f2-42e2-be90-09909bc28fec,Pagamento de fornecedor,2025-06-03,5013.69
+b8de97bc-71f2-42e2-be90-09909bc28fec,Pagamento de fornecedor,2025-06-08,3208.91
+b8de97bc-71f2-42e2-be90-09909bc28fec,Pagamento de fornecedor,2025-07-09,4265.74
+b8de97bc-71f2-42e2-be90-09909bc28fec,Pagamento de fornecedor,2025-07-17,3918.68
+b8de97bc-71f2-42e2-be90-09909bc28fec,Pagamento de fornecedor,2025-08-09,3043.23
+b8de97bc-71f2-42e2-be90-09909bc28fec,Pagamento de fornecedor,2025-08-10,3785.53
+b8de97bc-71f2-42e2-be90-09909bc28fec,Pagamento de fornecedor,2025-08-12,6350.18
+b8de97bc-71f2-42e2-be90-09909bc28fec,Pagamento de fornecedor,2025-08-16,4345.55
+b8de97bc-71f2-42e2-be90-09909bc28fec,Pagamento de fornecedor,2025-08-17,2864.03
+b8de97bc-71f2-42e2-be90-09909bc28fec,Pagamento de serviços,2025-02-23,4300.85
+b8de97bc-71f2-42e2-be90-09909bc28fec,Pagamento de serviços,2025-04-08,3950.22
+b8de97bc-71f2-42e2-be90-09909bc28fec,Pagamento de serviços,2025-04-12,1843.09
+b8de97bc-71f2-42e2-be90-09909bc28fec,Pagamento de serviços,2025-04-21,8297.16
+b8de97bc-71f2-42e2-be90-09909bc28fec,Pagamento de serviços,2025-05-28,4246.23
+b8de97bc-71f2-42e2-be90-09909bc28fec,Pagamento de serviços,2025-05-31,4241.41
+b8de97bc-71f2-42e2-be90-09909bc28fec,Pagamento de serviços,2025-06-01,9556.71
+b8de97bc-71f2-42e2-be90-09909bc28fec,Pagamento de serviços,2025-06-05,1219.16
+b8de97bc-71f2-42e2-be90-09909bc28fec,Pagamento de serviços,2025-06-08,1760.47
+b8de97bc-71f2-42e2-be90-09909bc28fec,Pagamento de serviços,2025-06-16,9088.81
+b8de97bc-71f2-42e2-be90-09909bc28fec,Pagamento de serviços,2025-06-23,2000.91
+b8de97bc-71f2-42e2-be90-09909bc28fec,Pagamento de serviços,2025-06-30,9500.56
+b8de97bc-71f2-42e2-be90-09909bc28fec,Pagamento de serviços,2025-07-05,7385.43
+b8de97bc-71f2-42e2-be90-09909bc28fec,Pagamento de serviços,2025-08-02,8725.94
+b8de97bc-71f2-42e2-be90-09909bc28fec,Pagamento de serviços,2025-08-07,4817.49
+b8de97bc-71f2-42e2-be90-09909bc28fec,Pagamento de serviços,2025-08-17,2073.22
+b8de97bc-71f2-42e2-be90-09909bc28fec,Pagamento de serviços,2025-08-18,7585.21
+b8de97bc-71f2-42e2-be90-09909bc28fec,Recebimento de fatura,2025-03-10,7143.56
+b8de97bc-71f2-42e2-be90-09909bc28fec,Recebimento de fatura,2025-03-18,378.28
+b8de97bc-71f2-42e2-be90-09909bc28fec,Recebimento de fatura,2025-04-15,9442.28
+b8de97bc-71f2-42e2-be90-09909bc28fec,Recebimento de fatura,2025-04-17,6211.56
+b8de97bc-71f2-42e2-be90-09909bc28fec,Recebimento de fatura,2025-04-19,9241.27
+b8de97bc-71f2-42e2-be90-09909bc28fec,Recebimento de fatura,2025-04-30,5014.4
+b8de97bc-71f2-42e2-be90-09909bc28fec,Recebimento de fatura,2025-05-03,9251.17
+b8de97bc-71f2-42e2-be90-09909bc28fec,Recebimento de fatura,2025-05-04,7550.36
+b8de97bc-71f2-42e2-be90-09909bc28fec,Recebimento de fatura,2025-05-13,2680.07
+b8de97bc-71f2-42e2-be90-09909bc28fec,Recebimento de fatura,2025-05-28,2364.12
+b8de97bc-71f2-42e2-be90-09909bc28fec,Recebimento de fatura,2025-06-06,3859.09
+b8de97bc-71f2-42e2-be90-09909bc28fec,Recebimento de fatura,2025-07-04,5356.39
+b8de97bc-71f2-42e2-be90-09909bc28fec,Recebimento de fatura,2025-07-07,4016.03
+b8de97bc-71f2-42e2-be90-09909bc28fec,Recebimento de fatura,2025-08-08,7789.57
+b8de97bc-71f2-42e2-be90-09909bc28fec,Recebimento de fatura,2025-08-11,2521.57
+b8de97bc-71f2-42e2-be90-09909bc28fec,Transferência bancária,2025-03-19,7204.86
+b8de97bc-71f2-42e2-be90-09909bc28fec,Transferência bancária,2025-03-23,9077.5
+b8de97bc-71f2-42e2-be90-09909bc28fec,Transferência bancária,2025-04-10,10843.26
+b8de97bc-71f2-42e2-be90-09909bc28fec,Transferência bancária,2025-04-13,2311.33
+b8de97bc-71f2-42e2-be90-09909bc28fec,Transferência bancária,2025-04-17,5464.33
+b8de97bc-71f2-42e2-be90-09909bc28fec,Transferência bancária,2025-04-18,2927.1
+b8de97bc-71f2-42e2-be90-09909bc28fec,Transferência bancária,2025-05-07,1377.82
+b8de97bc-71f2-42e2-be90-09909bc28fec,Transferência bancária,2025-05-25,4882.44
+b8de97bc-71f2-42e2-be90-09909bc28fec,Transferência bancária,2025-06-05,4044.13
+b8de97bc-71f2-42e2-be90-09909bc28fec,Transferência bancária,2025-06-16,4525.91
+b8de97bc-71f2-42e2-be90-09909bc28fec,Transferência bancária,2025-06-18,8984.01
+b8de97bc-71f2-42e2-be90-09909bc28fec,Transferência bancária,2025-07-07,7946.17
+b8de97bc-71f2-42e2-be90-09909bc28fec,Transferência bancária,2025-07-11,9730.93
+b8de97bc-71f2-42e2-be90-09909bc28fec,Transferência bancária,2025-07-12,1981.74
+b8de97bc-71f2-42e2-be90-09909bc28fec,Transferência bancária,2025-07-17,8140.17
+b8de97bc-71f2-42e2-be90-09909bc28fec,Transferência bancária,2025-07-27,192.61
+b8de97bc-71f2-42e2-be90-09909bc28fec,Transferência bancária,2025-08-08,4303.22
+b8de97bc-71f2-42e2-be90-09909bc28fec,Transferência bancária,2025-08-09,2219.92
+b8de97bc-71f2-42e2-be90-09909bc28fec,Transferência bancária,2025-08-19,7852.98
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Compra de produto,2025-02-23,5018.9
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Compra de produto,2025-03-06,3732.1
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Compra de produto,2025-03-07,3179.14
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Compra de produto,2025-03-15,5173.58
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Compra de produto,2025-03-25,8599.62
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Compra de produto,2025-04-14,1972.73
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Compra de produto,2025-06-12,3822.62
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Compra de produto,2025-06-24,5155.85
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Compra de produto,2025-07-06,186.15
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Compra de produto,2025-08-10,5730.74
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Compra de produto,2025-08-18,4252.57
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Compra de produto,2025-08-19,7360.73
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Depósito em conta,2025-02-25,5424.81
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Depósito em conta,2025-03-08,5196.72
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Depósito em conta,2025-03-22,9085.86
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Depósito em conta,2025-03-23,6402.68
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Depósito em conta,2025-04-10,412.65
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Depósito em conta,2025-04-24,3484.44
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Depósito em conta,2025-05-07,2576.65
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Depósito em conta,2025-05-15,6874.24
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Depósito em conta,2025-05-22,1240.2
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Depósito em conta,2025-05-30,4709.15
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Depósito em conta,2025-06-04,4481.18
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Depósito em conta,2025-06-29,1910.43
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Depósito em conta,2025-07-04,6848.12
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Depósito em conta,2025-07-06,9178.37
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Depósito em conta,2025-07-07,2285.4
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Depósito em conta,2025-07-13,6779.65
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Pagamento de fornecedor,2025-03-11,1206.25
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Pagamento de fornecedor,2025-03-22,901.32
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Pagamento de fornecedor,2025-03-24,6410.05
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Pagamento de fornecedor,2025-04-22,1100.98
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Pagamento de fornecedor,2025-05-09,2439.7
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Pagamento de fornecedor,2025-05-15,6464.02
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Pagamento de fornecedor,2025-06-26,552.55
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Pagamento de fornecedor,2025-07-08,4651.8
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Pagamento de fornecedor,2025-07-27,1029.56
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Pagamento de fornecedor,2025-07-31,5329.78
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Pagamento de fornecedor,2025-08-02,8216.57
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Pagamento de serviços,2025-02-21,6580.41
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Pagamento de serviços,2025-03-11,6352.5
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Pagamento de serviços,2025-04-03,5986.69
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Pagamento de serviços,2025-04-19,7062.12
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Pagamento de serviços,2025-05-04,9545.26
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Pagamento de serviços,2025-05-08,1551.5
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Pagamento de serviços,2025-05-21,7927.4
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Pagamento de serviços,2025-05-22,151.28
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Pagamento de serviços,2025-06-10,5055.99
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Pagamento de serviços,2025-06-11,2831.35
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Pagamento de serviços,2025-06-20,2296.46
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Pagamento de serviços,2025-06-25,3086.7
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Pagamento de serviços,2025-07-01,2165.88
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Pagamento de serviços,2025-07-24,6061.12
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Pagamento de serviços,2025-07-28,4332.04
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Pagamento de serviços,2025-08-07,395.52
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Pagamento de serviços,2025-08-18,7736.87
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Recebimento de fatura,2025-02-25,7447.76
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Recebimento de fatura,2025-03-04,9417.45
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Recebimento de fatura,2025-03-11,2869.94
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Recebimento de fatura,2025-03-13,11126.21
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Recebimento de fatura,2025-03-14,1178.83
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Recebimento de fatura,2025-03-18,587.92
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Recebimento de fatura,2025-04-11,1443.95
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Recebimento de fatura,2025-05-26,6540.1
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Recebimento de fatura,2025-05-28,5077.61
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Recebimento de fatura,2025-07-04,9892.02
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Recebimento de fatura,2025-07-11,5555.17
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Transferência bancária,2025-04-04,2701.13
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Transferência bancária,2025-04-28,1589.49
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Transferência bancária,2025-05-16,5717.36
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Transferência bancária,2025-05-18,8432.96
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Transferência bancária,2025-06-16,2067.57
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Transferência bancária,2025-07-18,4951.87
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Transferência bancária,2025-07-20,2278.84
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Transferência bancária,2025-07-21,2007.22
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Transferência bancária,2025-08-07,4254.9
+bdcfa4ac-6a1d-4b2b-ae6e-ac8e0eeaa209,Transferência bancária,2025-08-13,9240.15
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Compra de produto,2025-02-21,3717.71
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Compra de produto,2025-03-10,8247.37
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Compra de produto,2025-03-19,8620.9
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Compra de produto,2025-04-08,404.12
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Compra de produto,2025-04-22,2355.27
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Compra de produto,2025-04-28,9285.38
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Compra de produto,2025-05-26,7068.66
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Compra de produto,2025-06-12,583.15
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Compra de produto,2025-06-17,7717.11
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Compra de produto,2025-06-25,1375.19
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Compra de produto,2025-06-28,430.53
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Compra de produto,2025-07-25,2282.22
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Compra de produto,2025-07-27,9597.13
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Compra de produto,2025-08-18,6539.5
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Depósito em conta,2025-02-26,3395.53
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Depósito em conta,2025-03-05,2293.94
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Depósito em conta,2025-03-07,8846.19
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Depósito em conta,2025-04-03,6374.38
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Depósito em conta,2025-04-21,6582.19
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Depósito em conta,2025-05-07,6900.45
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Depósito em conta,2025-05-11,769.55
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Depósito em conta,2025-05-12,3886.94
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Depósito em conta,2025-06-15,5050.89
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Depósito em conta,2025-06-16,6561.36
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Depósito em conta,2025-06-19,616.15
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Depósito em conta,2025-07-06,2446.51
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Depósito em conta,2025-07-09,3473.71
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Depósito em conta,2025-07-13,1299.48
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Depósito em conta,2025-07-15,7719.65
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Depósito em conta,2025-07-26,8596.83
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Depósito em conta,2025-08-05,8397.38
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Pagamento de fornecedor,2025-03-22,603.64
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Pagamento de fornecedor,2025-03-27,6997.28
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Pagamento de fornecedor,2025-03-28,4780.65
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Pagamento de fornecedor,2025-04-01,5937.21
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Pagamento de fornecedor,2025-04-15,1998.95
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Pagamento de fornecedor,2025-04-16,1294.62
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Pagamento de fornecedor,2025-05-21,1586.13
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Pagamento de fornecedor,2025-05-25,5294.84
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Pagamento de fornecedor,2025-05-27,2393.37
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Pagamento de fornecedor,2025-06-29,1474.95
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Pagamento de fornecedor,2025-07-07,215.75
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Pagamento de fornecedor,2025-07-08,3520.4
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Pagamento de fornecedor,2025-07-28,3885.49
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Pagamento de fornecedor,2025-08-10,9276.73
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Pagamento de fornecedor,2025-08-16,158.48
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Pagamento de serviços,2025-03-07,9229.75
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Pagamento de serviços,2025-03-10,8970.31
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Pagamento de serviços,2025-04-03,1017.08
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Pagamento de serviços,2025-05-10,7809.55
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Pagamento de serviços,2025-05-20,6121.29
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Pagamento de serviços,2025-05-22,6870.25
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Pagamento de serviços,2025-06-04,5442.61
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Pagamento de serviços,2025-07-09,5038.7
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Pagamento de serviços,2025-07-14,10764.27
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Pagamento de serviços,2025-08-02,6328.75
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Recebimento de fatura,2025-03-14,509.32
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Recebimento de fatura,2025-03-21,8398.9
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Recebimento de fatura,2025-04-23,6588.34
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Recebimento de fatura,2025-05-05,8336.14
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Recebimento de fatura,2025-05-18,9911.35
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Recebimento de fatura,2025-05-27,5332.41
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Recebimento de fatura,2025-06-13,1139.94
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Recebimento de fatura,2025-06-23,6348.11
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Recebimento de fatura,2025-07-24,8693.65
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Recebimento de fatura,2025-07-31,1914.05
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Recebimento de fatura,2025-08-01,8765.61
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Transferência bancária,2025-03-14,8668.78
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Transferência bancária,2025-03-17,1267.77
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Transferência bancária,2025-04-02,737.38
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Transferência bancária,2025-04-13,5264.56
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Transferência bancária,2025-05-12,2614.96
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Transferência bancária,2025-05-14,9919.45
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Transferência bancária,2025-05-16,3643.45
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Transferência bancária,2025-05-20,7669.92
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Transferência bancária,2025-05-22,7255.42
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Transferência bancária,2025-06-25,5395.06
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Transferência bancária,2025-07-02,4301.65
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Transferência bancária,2025-07-19,3230.68
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Transferência bancária,2025-08-02,7719.98
+ccc382e0-fb81-4a73-baac-7ec64e9f9c9f,Transferência bancária,2025-08-13,3548.85
+db43715b-bc4b-4392-ad6b-aac18159b841,Compra de produto,2025-03-08,6336.27
+db43715b-bc4b-4392-ad6b-aac18159b841,Compra de produto,2025-03-10,2750.3
+db43715b-bc4b-4392-ad6b-aac18159b841,Compra de produto,2025-04-03,3734.0
+db43715b-bc4b-4392-ad6b-aac18159b841,Compra de produto,2025-04-11,5517.07
+db43715b-bc4b-4392-ad6b-aac18159b841,Compra de produto,2025-04-17,865.46
+db43715b-bc4b-4392-ad6b-aac18159b841,Compra de produto,2025-04-18,935.37
+db43715b-bc4b-4392-ad6b-aac18159b841,Compra de produto,2025-05-08,2167.6
+db43715b-bc4b-4392-ad6b-aac18159b841,Compra de produto,2025-05-10,6646.58
+db43715b-bc4b-4392-ad6b-aac18159b841,Compra de produto,2025-05-16,9018.73
+db43715b-bc4b-4392-ad6b-aac18159b841,Compra de produto,2025-06-06,7983.91
+db43715b-bc4b-4392-ad6b-aac18159b841,Compra de produto,2025-06-20,4028.16
+db43715b-bc4b-4392-ad6b-aac18159b841,Compra de produto,2025-07-02,9766.89
+db43715b-bc4b-4392-ad6b-aac18159b841,Compra de produto,2025-07-20,9164.22
+db43715b-bc4b-4392-ad6b-aac18159b841,Depósito em conta,2025-03-14,5121.23
+db43715b-bc4b-4392-ad6b-aac18159b841,Depósito em conta,2025-03-28,195.84
+db43715b-bc4b-4392-ad6b-aac18159b841,Depósito em conta,2025-04-10,6786.4
+db43715b-bc4b-4392-ad6b-aac18159b841,Depósito em conta,2025-05-07,6533.99
+db43715b-bc4b-4392-ad6b-aac18159b841,Depósito em conta,2025-05-08,2649.83
+db43715b-bc4b-4392-ad6b-aac18159b841,Depósito em conta,2025-05-24,7993.01
+db43715b-bc4b-4392-ad6b-aac18159b841,Depósito em conta,2025-06-04,436.71
+db43715b-bc4b-4392-ad6b-aac18159b841,Depósito em conta,2025-06-09,3039.5
+db43715b-bc4b-4392-ad6b-aac18159b841,Depósito em conta,2025-07-11,2939.41
+db43715b-bc4b-4392-ad6b-aac18159b841,Depósito em conta,2025-07-23,7544.26
+db43715b-bc4b-4392-ad6b-aac18159b841,Pagamento de fornecedor,2025-03-05,9287.09
+db43715b-bc4b-4392-ad6b-aac18159b841,Pagamento de fornecedor,2025-03-07,5843.02
+db43715b-bc4b-4392-ad6b-aac18159b841,Pagamento de fornecedor,2025-03-20,6954.57
+db43715b-bc4b-4392-ad6b-aac18159b841,Pagamento de fornecedor,2025-03-24,1220.29
+db43715b-bc4b-4392-ad6b-aac18159b841,Pagamento de fornecedor,2025-03-29,6056.19
+db43715b-bc4b-4392-ad6b-aac18159b841,Pagamento de fornecedor,2025-06-08,7177.53
+db43715b-bc4b-4392-ad6b-aac18159b841,Pagamento de fornecedor,2025-06-27,4501.1
+db43715b-bc4b-4392-ad6b-aac18159b841,Pagamento de fornecedor,2025-07-16,9597.17
+db43715b-bc4b-4392-ad6b-aac18159b841,Pagamento de fornecedor,2025-08-07,6111.24
+db43715b-bc4b-4392-ad6b-aac18159b841,Pagamento de fornecedor,2025-08-16,5806.53
+db43715b-bc4b-4392-ad6b-aac18159b841,Pagamento de fornecedor,2025-08-18,108.29
+db43715b-bc4b-4392-ad6b-aac18159b841,Pagamento de serviços,2025-03-02,8616.64
+db43715b-bc4b-4392-ad6b-aac18159b841,Pagamento de serviços,2025-03-12,9808.29
+db43715b-bc4b-4392-ad6b-aac18159b841,Pagamento de serviços,2025-03-17,15981.79
+db43715b-bc4b-4392-ad6b-aac18159b841,Pagamento de serviços,2025-04-01,6684.76
+db43715b-bc4b-4392-ad6b-aac18159b841,Pagamento de serviços,2025-04-03,206.95
+db43715b-bc4b-4392-ad6b-aac18159b841,Pagamento de serviços,2025-04-04,8831.41
+db43715b-bc4b-4392-ad6b-aac18159b841,Pagamento de serviços,2025-05-06,3812.41
+db43715b-bc4b-4392-ad6b-aac18159b841,Pagamento de serviços,2025-06-06,5975.12
+db43715b-bc4b-4392-ad6b-aac18159b841,Pagamento de serviços,2025-07-10,13355.72
+db43715b-bc4b-4392-ad6b-aac18159b841,Pagamento de serviços,2025-07-20,6324.49
+db43715b-bc4b-4392-ad6b-aac18159b841,Pagamento de serviços,2025-07-25,1796.21
+db43715b-bc4b-4392-ad6b-aac18159b841,Recebimento de fatura,2025-04-26,4202.4
+db43715b-bc4b-4392-ad6b-aac18159b841,Recebimento de fatura,2025-05-06,8321.63
+db43715b-bc4b-4392-ad6b-aac18159b841,Recebimento de fatura,2025-05-13,3916.67
+db43715b-bc4b-4392-ad6b-aac18159b841,Recebimento de fatura,2025-06-04,3842.07
+db43715b-bc4b-4392-ad6b-aac18159b841,Recebimento de fatura,2025-06-19,6194.34
+db43715b-bc4b-4392-ad6b-aac18159b841,Recebimento de fatura,2025-07-13,9110.53
+db43715b-bc4b-4392-ad6b-aac18159b841,Recebimento de fatura,2025-07-22,7068.43
+db43715b-bc4b-4392-ad6b-aac18159b841,Recebimento de fatura,2025-08-19,4456.56
+db43715b-bc4b-4392-ad6b-aac18159b841,Transferência bancária,2025-03-07,8533.64
+db43715b-bc4b-4392-ad6b-aac18159b841,Transferência bancária,2025-03-13,8682.57
+db43715b-bc4b-4392-ad6b-aac18159b841,Transferência bancária,2025-04-08,2276.78
+db43715b-bc4b-4392-ad6b-aac18159b841,Transferência bancária,2025-04-19,9614.34
+db43715b-bc4b-4392-ad6b-aac18159b841,Transferência bancária,2025-05-09,2950.81
+db43715b-bc4b-4392-ad6b-aac18159b841,Transferência bancária,2025-06-11,5312.76
+db43715b-bc4b-4392-ad6b-aac18159b841,Transferência bancária,2025-07-06,8425.9
+db43715b-bc4b-4392-ad6b-aac18159b841,Transferência bancária,2025-07-07,9003.61
+db43715b-bc4b-4392-ad6b-aac18159b841,Transferência bancária,2025-07-12,7345.45
+db43715b-bc4b-4392-ad6b-aac18159b841,Transferência bancária,2025-07-22,3532.81
+db43715b-bc4b-4392-ad6b-aac18159b841,Transferência bancária,2025-08-06,2534.75
+db43715b-bc4b-4392-ad6b-aac18159b841,Transferência bancária,2025-08-11,1404.08
+db43715b-bc4b-4392-ad6b-aac18159b841,Transferência bancária,2025-08-18,3157.87
+ee072c86-6645-4d81-840c-47472ee9f964,Compra de produto,2025-03-08,9816.88
+ee072c86-6645-4d81-840c-47472ee9f964,Compra de produto,2025-03-09,1087.04
+ee072c86-6645-4d81-840c-47472ee9f964,Compra de produto,2025-04-09,8554.96
+ee072c86-6645-4d81-840c-47472ee9f964,Compra de produto,2025-04-13,6799.95
+ee072c86-6645-4d81-840c-47472ee9f964,Compra de produto,2025-05-25,2407.36
+ee072c86-6645-4d81-840c-47472ee9f964,Compra de produto,2025-06-13,8054.46
+ee072c86-6645-4d81-840c-47472ee9f964,Compra de produto,2025-06-15,2501.04
+ee072c86-6645-4d81-840c-47472ee9f964,Compra de produto,2025-06-19,5920.39
+ee072c86-6645-4d81-840c-47472ee9f964,Compra de produto,2025-06-25,7783.48
+ee072c86-6645-4d81-840c-47472ee9f964,Compra de produto,2025-07-19,1540.18
+ee072c86-6645-4d81-840c-47472ee9f964,Compra de produto,2025-07-21,1707.83
+ee072c86-6645-4d81-840c-47472ee9f964,Compra de produto,2025-07-31,784.09
+ee072c86-6645-4d81-840c-47472ee9f964,Compra de produto,2025-08-04,6812.94
+ee072c86-6645-4d81-840c-47472ee9f964,Depósito em conta,2025-03-02,4159.1
+ee072c86-6645-4d81-840c-47472ee9f964,Depósito em conta,2025-03-13,12617.960000000001
+ee072c86-6645-4d81-840c-47472ee9f964,Depósito em conta,2025-03-18,5295.66
+ee072c86-6645-4d81-840c-47472ee9f964,Depósito em conta,2025-03-19,6256.49
+ee072c86-6645-4d81-840c-47472ee9f964,Depósito em conta,2025-04-06,8646.08
+ee072c86-6645-4d81-840c-47472ee9f964,Depósito em conta,2025-04-11,8327.42
+ee072c86-6645-4d81-840c-47472ee9f964,Depósito em conta,2025-04-13,9858.26
+ee072c86-6645-4d81-840c-47472ee9f964,Depósito em conta,2025-04-26,6390.26
+ee072c86-6645-4d81-840c-47472ee9f964,Depósito em conta,2025-05-24,450.21
+ee072c86-6645-4d81-840c-47472ee9f964,Depósito em conta,2025-05-25,9227.48
+ee072c86-6645-4d81-840c-47472ee9f964,Depósito em conta,2025-06-02,5912.81
+ee072c86-6645-4d81-840c-47472ee9f964,Depósito em conta,2025-06-04,6307.62
+ee072c86-6645-4d81-840c-47472ee9f964,Depósito em conta,2025-06-09,9377.13
+ee072c86-6645-4d81-840c-47472ee9f964,Depósito em conta,2025-06-14,8435.1
+ee072c86-6645-4d81-840c-47472ee9f964,Depósito em conta,2025-06-20,7577.41
+ee072c86-6645-4d81-840c-47472ee9f964,Depósito em conta,2025-07-09,8322.21
+ee072c86-6645-4d81-840c-47472ee9f964,Depósito em conta,2025-07-18,6748.42
+ee072c86-6645-4d81-840c-47472ee9f964,Depósito em conta,2025-08-15,6244.07
+ee072c86-6645-4d81-840c-47472ee9f964,Pagamento de fornecedor,2025-02-24,3714.9
+ee072c86-6645-4d81-840c-47472ee9f964,Pagamento de fornecedor,2025-03-02,1871.65
+ee072c86-6645-4d81-840c-47472ee9f964,Pagamento de fornecedor,2025-03-03,9254.31
+ee072c86-6645-4d81-840c-47472ee9f964,Pagamento de fornecedor,2025-04-01,9173.56
+ee072c86-6645-4d81-840c-47472ee9f964,Pagamento de fornecedor,2025-04-11,7673.64
+ee072c86-6645-4d81-840c-47472ee9f964,Pagamento de fornecedor,2025-04-23,6364.99
+ee072c86-6645-4d81-840c-47472ee9f964,Pagamento de fornecedor,2025-04-25,7400.59
+ee072c86-6645-4d81-840c-47472ee9f964,Pagamento de fornecedor,2025-04-27,6536.27
+ee072c86-6645-4d81-840c-47472ee9f964,Pagamento de fornecedor,2025-05-09,7862.95
+ee072c86-6645-4d81-840c-47472ee9f964,Pagamento de fornecedor,2025-06-06,7193.93
+ee072c86-6645-4d81-840c-47472ee9f964,Pagamento de fornecedor,2025-06-25,5504.54
+ee072c86-6645-4d81-840c-47472ee9f964,Pagamento de fornecedor,2025-07-13,1261.21
+ee072c86-6645-4d81-840c-47472ee9f964,Pagamento de fornecedor,2025-07-18,1423.12
+ee072c86-6645-4d81-840c-47472ee9f964,Pagamento de fornecedor,2025-07-28,9456.68
+ee072c86-6645-4d81-840c-47472ee9f964,Pagamento de serviços,2025-03-18,414.67
+ee072c86-6645-4d81-840c-47472ee9f964,Pagamento de serviços,2025-03-24,8004.65
+ee072c86-6645-4d81-840c-47472ee9f964,Pagamento de serviços,2025-04-06,6719.3
+ee072c86-6645-4d81-840c-47472ee9f964,Pagamento de serviços,2025-04-07,4274.56
+ee072c86-6645-4d81-840c-47472ee9f964,Pagamento de serviços,2025-04-10,4286.06
+ee072c86-6645-4d81-840c-47472ee9f964,Pagamento de serviços,2025-05-04,5651.37
+ee072c86-6645-4d81-840c-47472ee9f964,Pagamento de serviços,2025-06-17,2392.3
+ee072c86-6645-4d81-840c-47472ee9f964,Pagamento de serviços,2025-06-21,5927.09
+ee072c86-6645-4d81-840c-47472ee9f964,Pagamento de serviços,2025-06-28,6845.41
+ee072c86-6645-4d81-840c-47472ee9f964,Pagamento de serviços,2025-07-06,4459.22
+ee072c86-6645-4d81-840c-47472ee9f964,Recebimento de fatura,2025-02-21,5968.55
+ee072c86-6645-4d81-840c-47472ee9f964,Recebimento de fatura,2025-03-19,6162.22
+ee072c86-6645-4d81-840c-47472ee9f964,Recebimento de fatura,2025-03-24,2229.86
+ee072c86-6645-4d81-840c-47472ee9f964,Recebimento de fatura,2025-04-13,9909.09
+ee072c86-6645-4d81-840c-47472ee9f964,Recebimento de fatura,2025-04-17,4021.4
+ee072c86-6645-4d81-840c-47472ee9f964,Recebimento de fatura,2025-04-18,8225.81
+ee072c86-6645-4d81-840c-47472ee9f964,Recebimento de fatura,2025-06-01,2935.77
+ee072c86-6645-4d81-840c-47472ee9f964,Recebimento de fatura,2025-06-23,3129.19
+ee072c86-6645-4d81-840c-47472ee9f964,Recebimento de fatura,2025-07-02,1845.84
+ee072c86-6645-4d81-840c-47472ee9f964,Recebimento de fatura,2025-07-03,4657.48
+ee072c86-6645-4d81-840c-47472ee9f964,Recebimento de fatura,2025-08-06,9792.8
+ee072c86-6645-4d81-840c-47472ee9f964,Transferência bancária,2025-02-27,259.55
+ee072c86-6645-4d81-840c-47472ee9f964,Transferência bancária,2025-03-24,407.0
+ee072c86-6645-4d81-840c-47472ee9f964,Transferência bancária,2025-04-02,7244.89
+ee072c86-6645-4d81-840c-47472ee9f964,Transferência bancária,2025-04-29,209.75
+ee072c86-6645-4d81-840c-47472ee9f964,Transferência bancária,2025-05-06,8573.4
+ee072c86-6645-4d81-840c-47472ee9f964,Transferência bancária,2025-05-29,589.35
+ee072c86-6645-4d81-840c-47472ee9f964,Transferência bancária,2025-06-25,8443.36
+ee072c86-6645-4d81-840c-47472ee9f964,Transferência bancária,2025-07-11,5109.56
+ee072c86-6645-4d81-840c-47472ee9f964,Transferência bancária,2025-07-12,7169.69
+ee072c86-6645-4d81-840c-47472ee9f964,Transferência bancária,2025-07-18,5835.83
+ee072c86-6645-4d81-840c-47472ee9f964,Transferência bancária,2025-07-29,9514.91
+ee072c86-6645-4d81-840c-47472ee9f964,Transferência bancária,2025-08-06,4591.94

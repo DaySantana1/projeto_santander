@@ -1,76 +1,80 @@
 import streamlit as st
 import pandas as pd
 import plotly.express as px
-from data_loader import load_empresas, load_transacoes, resumo_universo
+from data_loader import load_empresas, load_transacoes
 from utils import features_cashflow, classificar_momento, cluster_receita_despesa
 
 st.set_page_config(page_title="Análise de Perfil das Empresas", layout="wide")
+
+# Carrega o CSS customizado
 with open("styles.css") as f:
     st.markdown(f"<style>{f.read()}</style>", unsafe_allow_html=True)
 
-# st.sidebar.title("Menu")
-# st.sidebar.markdown("**Cadeia de valor** ➜ na aba ao lado\n\n**Momento da empresa** ➜ na primeira página")
+# Função para carregar e processar os dados (agora do Excel)
+@st.cache_data
+def load_data():
+    # --- CORREÇÃO APLICADA AQUI ---
+    # As funções agora são chamadas sem argumentos, pois os caminhos
+    # estão definidos dentro de data_loader.py
+    empresas = load_empresas()
+    trans = load_transacoes()
+    
+    if empresas.empty or trans.empty:
+        return pd.DataFrame(), pd.DataFrame(), pd.DataFrame(), pd.DataFrame()
+    
+    base = features_cashflow(trans)
+    perfil = classificar_momento(base)
+    perfil_cluster, _ = cluster_receita_despesa(perfil)
+    return empresas, base, perfil, perfil_cluster
 
-# --- caminhos dos seus CSVs (ajuste aqui) ---
-PATH_EMPRESAS = "data/empresas.csv"
-PATH_TRANS = "data/transacoes.csv"
-
-empresas = load_empresas(PATH_EMPRESAS)
-trans    = load_transacoes(PATH_TRANS)
-
-# Derivações
-base = features_cashflow(trans)
-perfil = classificar_momento(base)
-perfil_cluster, _ = cluster_receita_despesa(perfil)
-
-# KPIs
-resumo = resumo_universo(empresas, trans)
+empresas, base, perfil, perfil_cluster = load_data()
 
 st.markdown('<div class="big-title">Análise de Perfil das Empresas</div>', unsafe_allow_html=True)
-c1, c2, c3 = st.columns([1,1,1])
-with c1:
-    st.markdown('<div class="kpi-card">', unsafe_allow_html=True)
-    st.metric("Total de empresas analisadas", f"{resumo['total_empresas']:,}".replace(",","."))
-    st.markdown('</div>', unsafe_allow_html=True)
-with c2:
+
+if perfil.empty:
+    st.error("Não foi possível carregar os dados. Verifique as mensagens de erro acima e seu arquivo Excel.")
+else:
+    # KPIs Globais
+    col1, col2, col3 = st.columns(3)
     dist = perfil["momento"].value_counts(normalize=True)
-    maior_momento = dist.idxmax() if len(dist)>0 else "-"
-    share = f"{(dist.max()*100):.0f}%" if len(dist)>0 else "-"
-    st.markdown('<div class="kpi-card">', unsafe_allow_html=True)
-    st.metric("Maior participação por momento", share, help=f"Momento: {maior_momento}")
-    st.markdown('</div>', unsafe_allow_html=True)
-with c3:
-    saldo_med = empresas.groupby("ID")["vl_sldo"].last().mean() if "vl_sldo" in empresas else 0
-    st.markdown('<div class="kpi-card">', unsafe_allow_html=True)
-    st.metric("Saldo médio por empresa", f"R$ {saldo_med:,.0f}".replace(",","."))
-    st.markdown('</div>', unsafe_allow_html=True)
+    with col1:
+        st.markdown('<div class="kpi-card">', unsafe_allow_html=True)
+        st.metric("Total de empresas analisadas", perfil['id'].nunique())
+        st.markdown('</div>', unsafe_allow_html=True)
+    with col2:
+        st.markdown('<div class="kpi-card">', unsafe_allow_html=True)
+        st.metric("Momento predominante", dist.idxmax(), f"{(dist.max() * 100):.1f}% do total")
+        st.markdown('</div>', unsafe_allow_html=True)
+    with col3:
+        saldo_med = empresas.groupby("id")["vl_sldo"].last().mean()
+        st.markdown('<div class="kpi-card">', unsafe_allow_html=True)
+        st.metric("Saldo médio por empresa", f"R$ {saldo_med:,.0f}".replace(",", "."))
+        st.markdown('</div>', unsafe_allow_html=True)
 
-# Gráficos superiores
-c4, c5 = st.columns([1,1])
-with c4:
-    st.subheader("Comparativo por momento")
-    pie_df = perfil["momento"].value_counts().reset_index()
-    pie_df.columns = ["momento","qtde"]
-    fig = px.pie(pie_df, values="qtde", names="momento", hole=0.55)
-    st.plotly_chart(fig, use_container_width=True)
-with c5:
-    st.subheader("Transação média por mês (geral)")
-    mens = base.groupby("ano_mes")[["receita","despesa"]].mean().reset_index()
-    fig = px.bar(mens, x="ano_mes", y=["receita","despesa"], barmode="group")
-    st.plotly_chart(fig, use_container_width=True)
+    st.markdown("---")
+    
+    # Análises Globais
+    st.header("Visão Geral do Universo de Empresas")
+    c1, c2 = st.columns([1, 2])
+    with c1:
+        st.subheader("Distribuição por Momento")
+        pie_df = perfil["momento"].value_counts().reset_index()
+        fig_pie = px.pie(pie_df, values="count", names="momento", hole=0.4)
+        st.plotly_chart(fig_pie, use_container_width=True)
+    with c2:
+        st.subheader("Clusters de Receita vs. Despesa")
+        fig_scatter = px.scatter(perfil_cluster, x="cx_receita", y="cx_despesa", color="momento", hover_data=["id"])
+        st.plotly_chart(fig_scatter, use_container_width=True)
 
-# Série temporal (média)
-st.subheader("Fluxo líquido médio ao longo do tempo")
-serie = base.groupby("ano_mes")["fluxo_liq"].mean().reset_index()
-fig = px.line(serie, x="ano_mes", y="fluxo_liq")
-st.plotly_chart(fig, use_container_width=True)
+    st.markdown("---")
 
-# Scatter de clusters
-st.subheader("Clusters de empresas por Receita x Despesa")
-momento_sel = st.selectbox("Momento", options=["Todos"] + sorted(perfil_cluster["momento"].unique()))
-plot_df = perfil_cluster if momento_sel=="Todos" else perfil_cluster[perfil_cluster["momento"]==momento_sel]
-fig = px.scatter(plot_df, x="cx_receita", y="cx_despesa", color="momento", hover_data=["ID","margem_med"])
-fig.update_layout(xaxis_title="Receita média (6m)", yaxis_title="Despesa média (6m)")
-st.plotly_chart(fig, use_container_width=True)
-
-st.caption("Dica: refine a regra de classificação em `utils.py` conforme seu domínio (margem, volatilidade, sazonalidade etc.).")
+    # Análise Individual
+    st.header("Análise Detalhada por Empresa")
+    id_selecionado = st.selectbox("Selecione a empresa para análise:", sorted(perfil["id"].unique()))
+    
+    perfil_id = perfil[perfil["id"] == id_selecionado].iloc[0]
+    st.write(f"**Momento Atual:** {perfil_id['momento']} | **Margem Média:** {perfil_id['margem_med']:.1%}")
+    
+    hist_empresa = base[base["id"] == id_selecionado].sort_values("ano_mes")
+    fig_line = px.line(hist_empresa, x="ano_mes", y=["receita", "despesa", "fluxo_liq"], title=f"Histórico Financeiro da Empresa {id_selecionado}")
+    st.plotly_chart(fig_line, use_container_width=True)
